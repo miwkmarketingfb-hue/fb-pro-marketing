@@ -653,15 +653,16 @@ tailwind.config={darkMode:"class",theme:{extend:{"colors":{"tertiary-fixed":"#c4
     const form = document.getElementById('auditForm');
     if (form && sb) {
       form.addEventListener('submit', async function () {
-        const inputs = form.querySelectorAll('input[type="text"], input[type="tel"], input[type="email"], textarea');
-        const selects = form.querySelectorAll('select');
+        const fd = new FormData(form);
+        const textInputs = Array.from(form.querySelectorAll('input:not([type="hidden"]):not([type="checkbox"]):not([type="radio"])'));
+        const activeBudgetBtn = form.querySelector('button.border-primary, button.bg-primary, button.text-primary, [data-budget].active');
         const payload = {
-          contact_name: inputs[0]?.value?.trim() || '',
-          phone: inputs[1]?.value?.trim() || '',
-          line_id: inputs[2]?.value?.trim() || '',
-          fanpage_url: inputs[3]?.value?.trim() || '',
-          industry: selects[0]?.value || '',
-          ad_spend: selects[1]?.value || '',
+          contact_name: (fd.get('name') || fd.get('contact_name') || textInputs[0]?.value || '').toString().trim(),
+          phone: (fd.get('phone') || textInputs[1]?.value || '').toString().trim(),
+          line_id: (fd.get('line_id') || fd.get('lineId') || textInputs[2]?.value || '').toString().trim(),
+          fanpage_url: (fd.get('fanpage_url') || fd.get('page_url') || textInputs[3]?.value || '').toString().trim(),
+          industry: (fd.get('industry') || form.querySelector('select')?.value || '').toString().trim(),
+          ad_spend: (fd.get('budget') || fd.get('ad_spend') || activeBudgetBtn?.innerText?.replace(/\s+/g, ' ')?.trim() || '').toString().trim(),
           pain_points: [],
           preferred_date: '',
           preferred_time: ''
