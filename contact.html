@@ -754,6 +754,7 @@
 </section>
 </div>
 </div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
   // Interactive Date Selector Logic
   const dateChips = document.querySelectorAll('.date-chip');
@@ -798,10 +799,38 @@
     }
   }
 
-  // Simple Form Handling
-  function handleFormSubmit() {
-    const successMsg = document.getElementById('formSuccessMessage');
+  // Supabase Client
+  const SUPABASE_URL = 'https://svbsituuefhmlqemzdnv.supabase.co';
+  const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InN2YnNpdHV1ZWZobWxxZW16ZG52Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc0Njc0NDgsImV4cCI6MjExMzA0MzQ0OH0.W_UPQNOGnXkTzvhPDcFVRsN5v2z2zQdqJvG8s2TGq6E';
+  const supabaseClient = window.supabase ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
+
+  // Form Handling with Supabase
+  async function handleFormSubmit() {
     const form = document.getElementById('auditBookingForm');
+    const successMsg = document.getElementById('formSuccessMessage');
+    const inputs = form.querySelectorAll('input[type="text"], input[type="tel"]');
+    const selects = form.querySelectorAll('select');
+    const checkboxes = form.querySelectorAll('input[type="checkbox"]:checked');
+    const activeDate = document.querySelector('.date-chip.active-chip');
+    const activeTime = document.querySelector('.time-slot-btn.active-slot');
+
+    const payload = {
+      contact_name: inputs[0]?.value?.trim() || '',
+      phone: inputs[1]?.value?.trim() || '',
+      line_id: inputs[2]?.value?.trim() || '',
+      fanpage_url: inputs[3]?.value?.trim() || '',
+      industry: selects[0]?.value || '',
+      ad_spend: selects[1]?.value || '',
+      pain_points: Array.from(checkboxes).map(cb => cb.value || cb.nextElementSibling?.textContent?.trim() || 'selected'),
+      preferred_date: activeDate ? activeDate.textContent.trim() : '',
+      preferred_time: activeTime ? activeTime.textContent.trim() : ''
+    };
+
+    if (supabaseClient) {
+      const { error } = await supabaseClient.from('audit_bookings').insert([payload]);
+      if (error) console.error('Supabase insert error:', error);
+    }
+
     if (successMsg) {
       successMsg.classList.remove('hidden');
       form.reset();
