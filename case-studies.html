@@ -1,0 +1,1490 @@
+<!DOCTYPE html><html class="dark" lang="th" style=""><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;font-family:'Plus Jakarta Sans','Prompt',sans-serif;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
+  darkMode: "class",
+  theme: {
+    extend: {
+      "colors": {
+        "on-tertiary": "#472a00",
+        "primary-fixed": "#acedff",
+        "inverse-on-surface": "#2c303a",
+        "on-secondary-container": "#00311f",
+        "error": "#ffb4ab",
+        "on-secondary": "#003824",
+        "secondary-fixed": "#6ffbbe",
+        "surface-container-low": "#181b25",
+        "text-muted": "#64748B",
+        "on-secondary-fixed-variant": "#005236",
+        "surface-dim": "#0f131c",
+        "on-primary-container": "#00424f",
+        "surface-container-high": "#262a34",
+        "surface-base": "#090D16",
+        "text-secondary": "#94A3B8",
+        "outline": "#869397",
+        "tertiary-fixed-dim": "#ffb95f",
+        "inverse-primary": "#00687a",
+        "text-primary": "#F8FAFC",
+        "secondary-container": "#00a572",
+        "tertiary-fixed": "#ffddb8",
+        "surface-bright": "#353943",
+        "tertiary-container": "#e79400",
+        "tertiary": "#ffb95f",
+        "primary-container": "#06b6d4",
+        "outline-variant": "#3d494c",
+        "surface-elevated": "#0F172A",
+        "electric-blue": "#3B82F6",
+        "surface-container-highest": "#31353f",
+        "on-tertiary-container": "#563400",
+        "on-background": "#dfe2ef",
+        "background": "#0f131c",
+        "surface-tint": "#4cd7f6",
+        "surface-glass-border": "rgba(255, 255, 255, 0.12)",
+        "on-tertiary-fixed-variant": "#653e00",
+        "surface-variant": "#31353f",
+        "on-surface": "#dfe2ef",
+        "secondary-fixed-dim": "#4edea3",
+        "on-primary": "#003640",
+        "gold-light": "#FDE68A",
+        "secondary": "#4edea3",
+        "primary": "#4cd7f6",
+        "on-tertiary-fixed": "#2a1700",
+        "surface": "#0f131c",
+        "on-error": "#690005",
+        "surface-container": "#1c1f29",
+        "on-surface-variant": "#bcc9cd",
+        "surface-card": "rgba(15, 23, 42, 0.75)",
+        "on-primary-fixed-variant": "#004e5c",
+        "inverse-surface": "#dfe2ef",
+        "on-secondary-fixed": "#002113",
+        "error-container": "#93000a",
+        "primary-fixed-dim": "#4cd7f6",
+        "on-primary-fixed": "#001f26",
+        "surface-container-lowest": "#0a0e17",
+        "on-error-container": "#ffdad6"
+      },
+      "borderRadius": {
+        "DEFAULT": "0.25rem",
+        "lg": "0.5rem",
+        "xl": "0.75rem",
+        "full": "9999px"
+      },
+      "spacing": {
+        "space-md": "1rem",
+        "margin": "2rem",
+        "space-xs": "0.25rem",
+        "space-xl": "2.5rem",
+        "margin-mobile": "1.25rem",
+        "space-lg": "1.5rem",
+        "gutter": "1.5rem",
+        "gutter-mobile": "1rem",
+        "space-sm": "0.5rem"
+      },
+      "fontFamily": {
+        "headline-md-mobile": [
+          "Plus Jakarta Sans"
+        ],
+        "body-md": [
+          "Plus Jakarta Sans"
+        ],
+        "label-sm": [
+          "Plus Jakarta Sans"
+        ],
+        "headline-lg-mobile": [
+          "Plus Jakarta Sans"
+        ],
+        "display-xl-mobile": [
+          "Plus Jakarta Sans"
+        ],
+        "display-xl": [
+          "Plus Jakarta Sans"
+        ],
+        "body-lg": [
+          "Plus Jakarta Sans"
+        ],
+        "headline-sm": [
+          "Plus Jakarta Sans"
+        ],
+        "headline-lg": [
+          "Plus Jakarta Sans"
+        ],
+        "label-md": [
+          "Plus Jakarta Sans"
+        ],
+        "label-lg": [
+          "Plus Jakarta Sans"
+        ],
+        "headline-md": [
+          "Plus Jakarta Sans"
+        ],
+        "body-sm": [
+          "Plus Jakarta Sans"
+        ]
+      },
+      "fontSize": {
+        "headline-md-mobile": [
+          "22px",
+          {
+            "lineHeight": "32px",
+            "letterSpacing": "0em",
+            "fontWeight": "600"
+          }
+        ],
+        "body-md": [
+          "16px",
+          {
+            "lineHeight": "26px",
+            "letterSpacing": "0em",
+            "fontWeight": "400"
+          }
+        ],
+        "label-sm": [
+          "11px",
+          {
+            "lineHeight": "16px",
+            "letterSpacing": "0.08em",
+            "fontWeight": "700"
+          }
+        ],
+        "headline-lg-mobile": [
+          "28px",
+          {
+            "lineHeight": "38px",
+            "letterSpacing": "-0.01em",
+            "fontWeight": "700"
+          }
+        ],
+        "display-xl-mobile": [
+          "38px",
+          {
+            "lineHeight": "48px",
+            "letterSpacing": "-0.015em",
+            "fontWeight": "800"
+          }
+        ],
+        "display-xl": [
+          "56px",
+          {
+            "lineHeight": "68px",
+            "letterSpacing": "-0.02em",
+            "fontWeight": "800"
+          }
+        ],
+        "body-lg": [
+          "18px",
+          {
+            "lineHeight": "30px",
+            "letterSpacing": "0em",
+            "fontWeight": "400"
+          }
+        ],
+        "headline-sm": [
+          "20px",
+          {
+            "lineHeight": "30px",
+            "letterSpacing": "0em",
+            "fontWeight": "600"
+          }
+        ],
+        "headline-lg": [
+          "40px",
+          {
+            "lineHeight": "52px",
+            "letterSpacing": "-0.02em",
+            "fontWeight": "700"
+          }
+        ],
+        "label-md": [
+          "13px",
+          {
+            "lineHeight": "18px",
+            "letterSpacing": "0.04em",
+            "fontWeight": "600"
+          }
+        ],
+        "label-lg": [
+          "15px",
+          {
+            "lineHeight": "20px",
+            "letterSpacing": "0.02em",
+            "fontWeight": "600"
+          }
+        ],
+        "headline-md": [
+          "28px",
+          {
+            "lineHeight": "38px",
+            "letterSpacing": "-0.01em",
+            "fontWeight": "700"
+          }
+        ],
+        "body-sm": [
+          "14px",
+          {
+            "lineHeight": "22px",
+            "letterSpacing": "0.01em",
+            "fontWeight": "400"
+          }
+        ]
+      }
+    },
+  }
+}</script>  <script type="module" crossorigin src="/assets/main-hG0qJn72.js"></script>
+</head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 left-0 right-0 w-full z-50 bg-surface-dim/80 backdrop-blur-2xl shadow-[0_1px_12px_rgba(0,0,0,0.4)]"><div class="h-20 max-w-[1280px] mx-auto px-margin-mobile lg:px-margin flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md"><a class="flex items-center gap-space-sm group" href="index.html"><div class="h-10 w-10 rounded-xl bg-gradient-to-br from-cyan-400 to-emerald-400 p-0.5 shadow-[0_0_15px_rgba(6,182,212,0.35)] flex items-center justify-center shrink-0">
+  <div class="w-full h-full bg-slate-950 rounded-[10px] flex items-center justify-center font-bold text-cyan-400 text-sm">FB</div>
+</div><div class="flex flex-col"><span class="font-headline-sm text-headline-sm tracking-tight text-on-surface leading-none">FB PRO MARKETING</span><span class="font-label-sm text-label-sm uppercase text-primary tracking-widest leading-none mt-1">Performance Agency</span></div></a><div class="hidden xl:inline-flex items-center gap-space-xs px-2.5 py-1 rounded-full bg-surface-container-high"><span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span><span class="font-label-sm text-label-sm text-secondary uppercase">Meta Verified Partner</span></div></div><nav id="main-nav-menu" class="hidden lg:flex items-center gap-1 p-1 rounded-full bg-surface-container-low"><a class="px-3.5 py-2 rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all duration-200" href="index.html">หน้าแรก</a><a class="px-3.5 py-2 rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all duration-200" href="pricing.html">แพ็กเกจ &amp; ราคา</a><a class="px-3.5 py-2 rounded-full font-label-md text-label-md text-primary font-bold bg-surface-container-high shadow-[0_0_15px_rgba(6,182,212,0.25)]" href="case-studies.html">ผลงาน &amp; Case Studies</a><a class="px-3.5 py-2 rounded-full font-label-md text-label-md text-cyan-300 font-bold hover:text-white hover:bg-surface-container-high transition-all duration-200" href="website-portfolio.html">ผลงานเว็บไซต์</a><a class="px-3.5 py-2 rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all duration-200" href="articles.html">บทความ</a><a class="px-3.5 py-2 rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all duration-200" href="contact.html">ติดต่อเรา</a></nav><div class="flex items-center gap-space-md"><a class="relative inline-flex items-center justify-center px-5 py-2.5 rounded-full font-label-lg text-label-lg bg-secondary text-on-secondary shadow-[0_0_22px_rgba(78,222,163,0.45)] hover:scale-[1.02] active:scale-[0.98] transition-all duration-300 font-bold cursor-pointer" data-action="open-audit-modal" href="#"><span class="relative z-10 flex items-center gap-space-xs"><span class="material-symbols-outlined text-[18px]">insights</span>ปรึกษาฟรี / ประเมินเพจ</span></a><button id="mobile-menu-toggle" aria-label="Toggle Navigation" class="lg:hidden p-2.5 rounded-xl bg-surface-container-high text-on-surface hover:text-primary transition-colors flex items-center justify-center"><span class="material-symbols-outlined text-[24px]">menu</span></button></div></div></header><main class="w-full pt-20 bg-surface min-h-screen"><div class="flex flex-col w-full text-on-surface">
+<!-- HERO INTRO & TOP AGGREGATE KPIS -->
+<section class="relative w-full overflow-hidden pb-16">
+<!-- Cybernetic Ambient Gradients -->
+<div class="absolute -top-32 -left-20 w-96 h-96 bg-primary/10 rounded-full blur-3xl pointer-events-none"></div>
+<div class="absolute top-10 right-0 w-[500px] h-[500px] bg-secondary/10 rounded-full blur-[100px] pointer-events-none"></div>
+<div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin pt-10">
+<!-- Meta Badge & Eyebrow -->
+<div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+<div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-surface-container-high shadow-sm">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary animate-ping"></span>
+<span class="font-label-sm text-label-sm text-secondary tracking-widest uppercase font-bold">
+            PROVEN TRACK RECORD &amp; CLIENT SUCCESS
+          </span>
+</div>
+<div class="flex items-center gap-3 text-text-secondary font-label-md text-label-md">
+<span class="material-symbols-outlined text-primary text-[18px]">verified</span>
+<span class="">ข้อมูลอัปเดตไตรมาสล่าสุด 2025</span>
+</div>
+</div>
+<!-- Main Headline + Value Subtitle -->
+<div class="max-w-4xl">
+<h1 class="font-headline-lg text-headline-lg text-text-primary tracking-tight font-extrabold mb-4">
+          เจาะลึกผลงานจริง &amp; Case Studies
+          <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary"> แยกตามหมวดหมู่ธุรกิจ</span>
+</h1>
+<p class="font-body-lg text-body-lg text-text-secondary leading-relaxed max-w-3xl">
+          พิสูจน์ด้วยตัวเลขยอดขายจริง ROAS เฉลี่ย 5.8x - 14.2x จากกว่า 500+ แบรนด์ชั้นนำในไทย เปลี่ยนงบโฆษณาที่สูญเปล่าให้กลายเป็นเครื่องจักรผลิตกำไรด้วย Performance Framework เฉพาะอุตสาหกรรม
+        </p>
+</div>
+<!-- 4 High-Impact Stat Bento Cards -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md mt-10">
+<div class="p-6 rounded-2xl bg-surface-container-high/60 backdrop-blur-md shadow-xl relative overflow-hidden group hover:scale-[1.02] transition-all duration-300">
+<div class="absolute -right-6 -bottom-6 w-24 h-24 bg-primary/10 rounded-full blur-xl group-hover:bg-primary/20 transition-all"></div>
+<div class="flex items-center justify-between mb-3">
+<span class="font-label-md text-label-md text-text-secondary uppercase">ยอดขายสร้างให้ลูกค้า</span>
+<div class="w-9 h-9 rounded-xl bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">payments</span>
+</div>
+</div>
+<div class="font-display-xl text-display-xl text-text-primary font-extrabold tracking-tight leading-none mb-2">
+            ฿150M+
+          </div>
+<p class="font-label-sm text-label-sm text-secondary font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">trending_up</span> ยอดขายสะสมจาก 500+ พาร์ทเนอร์
+          </p>
+</div>
+<div class="p-6 rounded-2xl bg-surface-container-high/60 backdrop-blur-md shadow-xl relative overflow-hidden group hover:scale-[1.02] transition-all duration-300">
+<div class="absolute -right-6 -bottom-6 w-24 h-24 bg-secondary/10 rounded-full blur-xl group-hover:bg-secondary/20 transition-all"></div>
+<div class="flex items-center justify-between mb-3">
+<span class="font-label-md text-label-md text-text-secondary uppercase">ค่า ROAS สูงสุด</span>
+<div class="w-9 h-9 rounded-xl bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">rocket_launch</span>
+</div>
+</div>
+<div class="font-display-xl text-display-xl text-secondary font-extrabold tracking-tight leading-none mb-2">
+            14.2x
+          </div>
+<p class="font-label-sm text-label-sm text-text-secondary font-medium">
+            (ผลตอบแทนค่าโฆษณาเฉลี่ยกลุ่ม E-Commerce)
+          </p>
+</div>
+<div class="p-6 rounded-2xl bg-surface-container-high/60 backdrop-blur-md shadow-xl relative overflow-hidden group hover:scale-[1.02] transition-all duration-300">
+<div class="absolute -right-6 -bottom-6 w-24 h-24 bg-primary/10 rounded-full blur-xl group-hover:bg-primary/20 transition-all"></div>
+<div class="flex items-center justify-between mb-3">
+<span class="font-label-md text-label-md text-text-secondary uppercase">Cost Per Lead (CPL)</span>
+<div class="w-9 h-9 rounded-xl bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">price_check</span>
+</div>
+</div>
+<div class="font-display-xl text-display-xl text-primary font-extrabold tracking-tight leading-none mb-2">
+            -45%
+          </div>
+<p class="font-label-sm text-label-sm text-secondary font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">arrow_downward</span> ลดต้นทุนต่อแชททักจริงเฉลี่ย
+          </p>
+</div>
+<div class="p-6 rounded-2xl bg-surface-container-high/60 backdrop-blur-md shadow-xl relative overflow-hidden group hover:scale-[1.02] transition-all duration-300">
+<div class="absolute -right-6 -bottom-6 w-24 h-24 bg-gold-light/10 rounded-full blur-xl group-hover:bg-gold-light/20 transition-all"></div>
+<div class="flex items-center justify-between mb-3">
+<span class="font-label-md text-label-md text-text-secondary uppercase">อัตราต่อสัญญา</span>
+<div class="w-9 h-9 rounded-xl bg-surface-container flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[20px]">thumb_up</span>
+</div>
+</div>
+<div class="font-display-xl text-display-xl text-tertiary font-extrabold tracking-tight leading-none mb-2">
+            94.8%
+          </div>
+<p class="font-label-sm text-label-sm text-text-secondary font-medium">
+            Retention Rate ลูกค้ารายเดือนต่อเนื่อง 12+ เดือน
+          </p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- FEATURED CASE STUDY SPOTLIGHT (HIGH-CONVERTING HERO PANEL) -->
+<section class="w-full py-12">
+<div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin">
+<div class="mb-6 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[24px]">workspace_premium</span>
+<span class="font-headline-sm text-headline-sm text-text-primary font-bold">Featured Case Spotlight: HVO CCTV ติดตั้งกล้อง 4K คมชัด ยกระดับความปลอดภัย</span>
+</div>
+<span class="hidden md:inline-flex px-3 py-1 rounded-full bg-secondary-container/20 text-secondary font-label-sm text-label-sm font-semibold">
+          Security &amp; Smart System Model
+        </span>
+</div>
+<!-- Spotlight Card Structure -->
+<div class="rounded-3xl bg-surface-container-high/80 p-8 lg:p-10 shadow-2xl backdrop-blur-xl relative overflow-hidden">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+<!-- Left: Campaign Media & Before/After Comparison Grid -->
+<div class="lg:col-span-6 flex flex-col gap-6">
+<div class="relative rounded-2xl overflow-hidden shadow-lg h-72 w-full">
+<img class="w-full h-full object-cover" data-alt="HVO CCTV ติดตั้งกล้อง 4K คมชัด ระบบความปลอดภัยครบวงจร ประสบการณ์กว่า 20 ปี" src="/images/hvo_cctv_hero.jpg">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-base via-surface-base/30 to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4 flex items-center justify-between">
+<div>
+<span class="px-2.5 py-1 rounded-lg bg-orange-500 text-white font-label-sm text-label-sm font-bold uppercase">HVO CCTV Thailand</span>
+<p class="text-white font-headline-sm text-headline-sm font-bold mt-1">HVO CCTV ติดตั้งกล้อง 4K คมชัด</p>
+</div>
+<div class="px-3 py-1.5 rounded-full bg-surface-container-lowest/80 backdrop-blur-md text-secondary font-label-md text-label-md font-bold">
+                  ROAS 9.2x
+                </div>
+</div>
+</div>
+<!-- Before vs After Comparison Matrix -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<!-- Before Box -->
+<div class="p-4 rounded-xl bg-surface-container-lowest/60">
+<div class="flex items-center gap-2 mb-2">
+<span class="w-2.5 h-2.5 rounded-full bg-error"></span>
+<span class="font-label-md text-label-md text-error font-bold uppercase">ก่อนร่วมงานกับเรา (BEFORE)</span>
+</div>
+<ul class="space-y-1.5 font-body-sm text-body-sm text-text-secondary">
+<li class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-error shrink-0">close</span>
+                    ค่าแอดพุ่ง ระบบกล้องเดิมคมชัดต่ำ
+                  </li>
+<li class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-error shrink-0">close</span>
+                    ปิดงานติดตั้งองค์กรขนาดใหญ่ยาก
+                  </li>
+<li class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-error shrink-0">close</span>
+                    เพจขาดความน่าเชื่อถือ ลูกค้าไม่มั่นใจ
+                  </li>
+</ul>
+</div>
+<!-- After Box -->
+<div class="p-4 rounded-xl bg-surface-container-lowest/90 relative overflow-hidden">
+<div class="absolute top-0 right-0 w-16 h-16 bg-secondary/15 rounded-bl-3xl"></div>
+<div class="flex items-center gap-2 mb-2">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span class="font-label-md text-label-md text-secondary font-bold uppercase">หลังใช้ FB PRO FRAMEWORK</span>
+</div>
+<ul class="space-y-1.5 font-body-sm text-body-sm text-text-primary">
+<li class="flex items-center gap-1.5 font-semibold">
+<span class="material-symbols-outlined text-[16px] text-secondary shrink-0">check_circle</span>
+                    ยอดทักสอบถามเพิ่มขึ้น +420%
+                  </li>
+<li class="flex items-center gap-1.5 font-semibold">
+<span class="material-symbols-outlined text-[16px] text-secondary shrink-0">check_circle</span>
+                    สเกลงานติดตั้งบ้านหรู &amp; โรงงาน
+                  </li>
+<li class="flex items-center gap-1.5 font-semibold">
+<span class="material-symbols-outlined text-[16px] text-secondary shrink-0">check_circle</span>
+                    คิวช่างแน่นล่วงหน้า 2 เดือน
+                  </li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Right: Strategy Pillars & Founder Testimonial -->
+<div class="lg:col-span-6 flex flex-col justify-between h-full space-y-6">
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider font-bold">Execution Strategy</span>
+<h2 class="font-headline-md text-headline-md text-text-primary font-bold mt-1 mb-4">
+                เปลี่ยนหน้าเพจธรรมดาให้เป็น "เครื่องจักรคัดกรองเคสกำลังซื้อสูง"
+              </h2>
+<div class="space-y-3">
+<div class="flex items-start gap-3 p-3 rounded-xl bg-surface-container">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[20px]">videocam</span>
+</div>
+<div>
+<h3 class="font-label-lg text-label-lg text-text-primary font-bold">High-Impact 4K Visual Demo Ads</h3>
+<p class="font-body-sm text-body-sm text-text-secondary">ดึงดูดกลุ่มผู้ซื้อด้วยคลิปวิดีโอทดสอบกล้อง 4K คมชัด ซูมถอดป้ายทะเบียน และโชว์ระบบ AI ตรวจจับความปลอดภัยรอบทิศทาง</p>
+</div>
+</div>
+<div class="flex items-start gap-3 p-3 rounded-xl bg-surface-container">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined text-[20px]">domain</span>
+</div>
+<div>
+<h3 class="font-label-lg text-label-lg text-text-primary font-bold">High-Net-Worth &amp; B2B Targeting</h3>
+<p class="font-body-sm text-body-sm text-text-secondary">ล็อกเป้าหมายเจ้าของบ้านหรู ผู้บริหารโรงงาน คอนโด และองค์กรที่ต้องการระบบความปลอดภัยมาตรฐานสูง</p>
+</div>
+</div>
+<div class="flex items-start gap-3 p-3 rounded-xl bg-surface-container">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-tertiary shrink-0">
+<span class="material-symbols-outlined text-[20px]">support_agent</span>
+</div>
+<div>
+<h3 class="font-label-lg text-label-lg text-text-primary font-bold">Fast-Response Lead Automation</h3>
+<p class="font-body-sm text-body-sm text-text-secondary">วางระบบแอดมินตอบสคริปต์ประเมินราคาหน้างานฟรีภายใน 60 วินาที พร้อมส่งทีมช่างสำรวจทันที</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Founder Quote Box -->
+<div class="p-4 rounded-xl bg-surface-container-lowest/80 relative">
+<div class="flex items-center gap-3 mb-2">
+<div class="w-10 h-10 rounded-full overflow-hidden shrink-0">
+<img class="w-full h-full object-cover" data-alt="Portrait of Thai male security system manager founder" src="/images/hvo_cctv_founder.jpg">
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-text-primary font-bold">คุณวิศรุต (ผู้บริหาร HVO CCTV)</h4>
+<p class="font-label-sm text-label-sm text-text-secondary">ผู้นำด้านระบบความปลอดภัย ประสบการณ์มากกว่า 20 ปี</p>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant italic">
+                "หลังจาก FB PRO เข้ามาปรับโครงสร้างหน้าเพจ ทำวิดีโอโชว์เคสกล้อง 4K คมชัด และวาง Ads Funnel ใหม่ ยอดขายพุ่งขึ้นอย่างเห็นได้ชัด ลูกค้าองค์กรและบ้านหรูไว้วางใจพร้อมโอนทันทีครับ"
+              </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CATEGORY GRID SHOWCASE (5 DETAILED CASE STUDIES) -->
+<section class="w-full py-12">
+<div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+<div>
+<span class="font-label-sm text-label-sm text-secondary uppercase font-bold tracking-widest">Industry Deep-Dives</span>
+<h2 class="font-headline-lg text-headline-lg text-text-primary font-bold mt-1">คลังผลงานแยกตามประเภทธุรกิจ</h2>
+</div>
+<p class="font-body-sm text-body-sm text-text-secondary max-w-md">
+          คลิกเปิดดูสรุปภาพรวมและกลยุทธ์เบื้องหลังความสำเร็จของแต่ละธุรกิจ เพื่อนำไปปรับใช้กับแบรนด์ของคุณ
+        </p>
+</div>
+<!-- Grid Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="cases-grid">
+<!-- CARD 1: CLINIC -->
+<div class="case-card clinic flex flex-col rounded-2xl bg-surface-container-high/60 backdrop-blur-md overflow-hidden shadow-lg hover:-translate-y-1 transition-all duration-300">
+<div class="relative h-48 w-full overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Modern skin aesthetics dermatology clinic in Thailand, featuring clean cyan lighting, high-tech skincare rejuvenation machines, and a sleek consultation desk." src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=800">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-dim via-transparent to-transparent"></div>
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary/20 backdrop-blur-md text-primary font-label-sm text-label-sm font-bold">
+              คลินิกความงาม &amp; ศัลยกรรม
+            </span>
+<div class="absolute bottom-3 left-3 right-3 flex items-center justify-between">
+<span class="font-label-lg text-label-lg font-bold text-white">The Aura Skin Clinic</span>
+<span class="font-label-sm text-label-sm text-secondary font-bold px-2 py-0.5 rounded bg-secondary/15">ROAS 9.4x</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow justify-between space-y-4">
+<!-- Metrics Badges -->
+<div class="grid grid-cols-3 gap-2 p-2.5 rounded-xl bg-surface-container text-center">
+<div>
+<span class="block font-headline-sm text-headline-sm font-extrabold text-secondary">+380%</span>
+<span class="block font-label-sm text-label-sm text-text-secondary">ยอดขายเพิ่ม</span>
+</div>
+<div>
+<span class="block font-headline-sm text-headline-sm font-extrabold text-primary">฿92</span>
+<span class="block font-label-sm text-label-sm text-text-secondary">ต้นทุนต่อทัก</span>
+</div>
+<div>
+<span class="block font-headline-sm text-headline-sm font-extrabold text-tertiary">9.4x</span>
+<span class="block font-label-sm text-label-sm text-text-secondary">ค่า ROAS</span>
+</div>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-text-primary font-bold mb-1">แก้ปัญหาค่าแอดแพง ทักแต่ไม่ซื้อ</h3>
+<p class="font-body-sm text-body-sm text-text-secondary">
+                ปรับจากยิงแอดภาพนิ่งทั่วไปเป็นการทดสอบ Video Ads กว่า 15 สไตล์ ชูจุดขายแพทย์ตัวจริงพร้อมการ Retargeting คนที่ดูรีวิวเกิน 75% ทำให้เกิดความมั่นใจสูงสุด
+              </p>
+</div>
+<div class="pt-3 flex items-center justify-between font-label-md text-label-md text-primary font-bold">
+<span class="flex items-center gap-1 group-hover:text-secondary">
+                อ่านกลยุทธ์ฉบับเต็ม <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</span>
+<span class="text-text-muted font-normal text-label-sm">ระยะเวลา: 6 เดือน</span>
+</div>
+</div>
+</div>
+<!-- CARD 2: F&B CAFE -->
+<div class="case-card fnb flex flex-col rounded-2xl bg-surface-container-high/60 backdrop-blur-md overflow-hidden shadow-lg hover:-translate-y-1 transition-all duration-300">
+<div class="relative h-48 w-full overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A trendy artisan craft burger restaurant and cafe in Bangkok, mouth-watering gourmet smash burgers, sizzling patties, golden french fries with craft soda, warm neon amber lighting, busy dining vibe." src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=800">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-dim via-transparent to-transparent"></div>
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-tertiary/20 backdrop-blur-md text-tertiary font-label-sm text-label-sm font-bold">
+              ร้านอาหาร คาเฟ่ &amp; แฟรนไชส์
+            </span>
+<div class="absolute bottom-3 left-3 right-3 flex items-center justify-between">
+<span class="font-label-lg text-label-lg font-bold text-white">Craft Burger &amp; Bistro</span>
+<span class="font-label-sm text-label-sm text-secondary font-bold px-2 py-0.5 rounded bg-secondary/15">ROAS 6.2x</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow justify-between space-y-4">
+<!-- Metrics Badges -->
+<div class="grid grid-cols-3 gap-2 p-2.5 rounded-xl bg-surface-container text-center">
+<div>
+<span class="block font-headline-sm text-headline-sm font-extrabold text-secondary">+250%</span>
+<span class="block font-label-sm text-label-sm text-text-secondary">ลูกค้า Walk-in</span>
+</div>
+<div>
+<span class="block font-headline-sm text-headline-sm font-extrabold text-primary">1.2M</span>
+<span class="block font-label-sm text-label-sm text-text-secondary">Local Reach</span>
+</div>
+<div>
+<span class="block font-headline-sm text-headline-sm font-extrabold text-tertiary">฿4.50</span>
+<span class="block font-label-sm text-label-sm text-text-secondary">Cost per View</span>
+</div>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-text-primary font-bold mb-1">เปลี่ยนร้านเงียบวันธรรมดาให้คิวแน่น</h3>
+<p class="font-body-sm text-body-sm text-text-secondary">
+                ยิงแอด Location-based ช่วง 11.00 และ 17.00 น. เจาะคนทำงานออฟฟิศในรัศมี 3 กิโลเมตร ชูโปรโมชัน Flash Set วันจันทร์-พฤหัสบดี ดึงคนเข้าร้านต่อเนื่อง
+              </p>
+</div>
+<div class="pt-3 flex items-center justify-between font-label-md text-label-md text-primary font-bold">
+<span class="flex items-center gap-1 group-hover:text-secondary">
+                อ่านกลยุทธ์ฉบับเต็ม <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</span>
+<span class="text-text-muted font-normal text-label-sm">ระยะเวลา: 3 เดือน</span>
+</div>
+</div>
+</div>
+<!-- CARD 3: FASHION E-COMMERCE -->
+<div class="case-card fashion flex flex-col rounded-2xl bg-surface-container-high/60 backdrop-blur-md overflow-hidden shadow-lg hover:-translate-y-1 transition-all duration-300">
+<div class="relative h-48 w-full overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="High-end minimalist Thai fashion clothing brand editorial photo shoot, elegant female model wearing modern beige tailored blazer and trousers, aesthetic studio lighting with sharp soft shadows." src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=800">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-dim via-transparent to-transparent"></div>
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-secondary/20 backdrop-blur-md text-secondary font-label-sm text-label-sm font-bold">
+              แฟชั่น &amp; อีคอมเมิร์ซ
+            </span>
+<div class="absolute bottom-3 left-3 right-3 flex items-center justify-between">
+<span class="font-label-lg text-label-lg font-bold text-white">LUMIÈRE Minimal Wear</span>
+<span class="font-label-sm text-label-sm text-secondary font-bold px-2 py-0.5 rounded bg-secondary/15">ROAS 12.8x</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow justify-between space-y-4">
+<!-- Metrics Badges -->
+<div class="grid grid-cols-3 gap-2 p-2.5 rounded-xl bg-surface-container text-center">
+<div>
+<span class="block font-headline-sm text-headline-sm font-extrabold text-secondary">฿4.2M</span>
+<span class="block font-label-sm text-label-sm text-text-secondary">ยอดขาย/เดือน</span>
+</div>
+<div>
+<span class="block font-headline-sm text-headline-sm font-extrabold text-primary">1,800+</span>
+<span class="block font-label-sm text-label-sm text-text-secondary">ออเดอร์/สัปดาห์</span>
+</div>
+<div>
+<span class="block font-headline-sm text-headline-sm font-extrabold text-tertiary">12.8x</span>
+<span class="block font-label-sm text-label-sm text-text-secondary">ROAS เฉลี่ย</span>
+</div>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-text-primary font-bold mb-1">สเกลยอดขายด้วย Advantage+ Catalog</h3>
+<p class="font-body-sm text-body-sm text-text-secondary">
+                ปรับโทนหน้าเพจเป็น Premium Lookbook พ่วงระบบ Dynamic Product Ads และ Lookalike 1% จากฐานลูกค้ายอดซื้อซ้ำสูง ดันยอดขายพุ่งทะลุ 4.2 ล้านบาทต่อเดือน
+              </p>
+</div>
+<div class="pt-3 flex items-center justify-between font-label-md text-label-md text-primary font-bold">
+<span class="flex items-center gap-1 group-hover:text-secondary">
+                อ่านกลยุทธ์ฉบับเต็ม <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</span>
+<span class="text-text-muted font-normal text-label-sm">ระยะเวลา: 8 เดือน</span>
+</div>
+</div>
+</div>
+<!-- CARD 4: HEALTH SUPPLEMENT & SKINCARE -->
+<div class="case-card clinic flex flex-col rounded-2xl bg-surface-container-high/60 backdrop-blur-md overflow-hidden shadow-lg hover:-translate-y-1 transition-all duration-300">
+<div class="relative h-48 w-full overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Premium dietary collagen supplement product display in glass bottle with glowing amber liquid droplet, botanical ingredients, clean pharmaceutical laboratory background, cyan and white lighting." src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=800">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-dim via-transparent to-transparent"></div>
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary/20 backdrop-blur-md text-primary font-label-sm text-label-sm font-bold">
+              อาหารเสริม &amp; สกินแคร์
+            </span>
+<div class="absolute bottom-3 left-3 right-3 flex items-center justify-between">
+<span class="font-label-lg text-label-lg font-bold text-white">VITA-GLOW Collagen</span>
+<span class="font-label-sm text-label-sm text-secondary font-bold px-2 py-0.5 rounded bg-secondary/15">ROAS 11.5x</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow justify-between space-y-4">
+<!-- Metrics Badges -->
+<div class="grid grid-cols-3 gap-2 p-2.5 rounded-xl bg-surface-container text-center">
+<div>
+<span class="block font-headline-sm text-headline-sm font-extrabold text-secondary">11.5x</span>
+<span class="block font-label-sm text-label-sm text-text-secondary">ROAS ปิดการขาย</span>
+</div>
+<div>
+<span class="block font-headline-sm text-headline-sm font-extrabold text-primary">-52%</span>
+<span class="block font-label-sm text-label-sm text-text-secondary">Cost/Purchase</span>
+</div>
+<div>
+<span class="block font-headline-sm text-headline-sm font-extrabold text-tertiary">20+</span>
+<span class="block font-label-sm text-label-sm text-text-secondary">A/B Creatives</span>
+</div>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-text-primary font-bold mb-1">เทสต์ Creative เร็วเพื่อคุมต้นทุนแอด</h3>
+<p class="font-body-sm text-body-sm text-text-secondary">
+                ใช้หลักการ Creative Performance ผลิต Hook Video 20 ชิ้นต่อสัปดาห์ คัดเฉพาะชิ้นที่ CTR เกิน 4% มาอัดสเกลแอด ตัดชิ้นที่ไม่ทำกำไรทิ้งทันทีใน 48 ชม.
+              </p>
+</div>
+<div class="pt-3 flex items-center justify-between font-label-md text-label-md text-primary font-bold">
+<span class="flex items-center gap-1 group-hover:text-secondary">
+                อ่านกลยุทธ์ฉบับเต็ม <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</span>
+<span class="text-text-muted font-normal text-label-sm">ระยะเวลา: 4 เดือน</span>
+</div>
+</div>
+</div>
+<!-- CARD 5: B2B & FRANCHISE -->
+<div class="case-card b2b flex flex-col rounded-2xl bg-surface-container-high/60 backdrop-blur-md overflow-hidden shadow-lg hover:-translate-y-1 transition-all duration-300">
+<div class="relative h-48 w-full overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Modern 24-hour smart commercial laundromat franchise shop in Bangkok, high-efficiency stainless steel industrial washing machines, clean cyan neon lighting, automated cashless kiosk." src="https://images.unsplash.com/photo-1545173168-9f1947eebb7f?q=80&w=800">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-dim via-transparent to-transparent"></div>
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary/20 backdrop-blur-md text-primary font-label-sm text-label-sm font-bold">
+              แฟรนไชส์ &amp; B2B High-Ticket
+            </span>
+<div class="absolute bottom-3 left-3 right-3 flex items-center justify-between">
+<span class="font-label-lg text-label-lg font-bold text-white">QuickWash Laundry Systems</span>
+<span class="font-label-sm text-label-sm text-secondary font-bold px-2 py-0.5 rounded bg-secondary/15">22 สาขาใหม่</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow justify-between space-y-4">
+<!-- Metrics Badges -->
+<div class="grid grid-cols-3 gap-2 p-2.5 rounded-xl bg-surface-container text-center">
+<div>
+<span class="block font-headline-sm text-headline-sm font-extrabold text-secondary">22</span>
+<span class="block font-label-sm text-label-sm text-text-secondary">สาขาปิดสำเร็จ</span>
+</div>
+<div>
+<span class="block font-headline-sm text-headline-sm font-extrabold text-primary">140+</span>
+<span class="block font-label-sm text-label-sm text-text-secondary">นัดเจรจาธุรกิจ</span>
+</div>
+<div>
+<span class="block font-headline-sm text-headline-sm font-extrabold text-tertiary">฿35M+</span>
+<span class="block font-label-sm text-label-sm text-text-secondary">มูลค่าสัญญารวม</span>
+</div>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-text-primary font-bold mb-1">ยิงแอดหาผู้ร่วมลงทุนแฟรนไชส์ตัวจริง</h3>
+<p class="font-body-sm text-body-sm text-text-secondary">
+                ออกแบบ Lead Ads เชื่อมต่อระบบคำนวณคืนทุน (ROI Calculator) กรองเฉพาะผู้มีเงินทุนพร้อมเริ่มธุรกิจและสนใจกระจายความเสี่ยงด้านการลงทุน
+              </p>
+</div>
+<div class="pt-3 flex items-center justify-between font-label-md text-label-md text-primary font-bold">
+<span class="flex items-center gap-1 group-hover:text-secondary">
+                อ่านกลยุทธ์ฉบับเต็ม <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</span>
+<span class="text-text-muted font-normal text-label-sm">ระยะเวลา: 6 เดือน</span>
+</div>
+</div>
+</div>
+<!-- CARD 6: REAL ESTATE & HIGH-TICKET B2B -->
+<div class="case-card b2b flex flex-col rounded-2xl bg-surface-container-high/60 backdrop-blur-md overflow-hidden shadow-lg hover:-translate-y-1 transition-all duration-300">
+<div class="relative h-48 w-full overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Luxury modern tropical pool villa architecture in Phuket Thailand, twilight evening sky, warm interior lighting reflecting on swimming pool, ultra-premium residential property." src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=800">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-dim via-transparent to-transparent"></div>
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-secondary/20 backdrop-blur-md text-secondary font-label-sm text-label-sm font-bold">
+              อสังหาริมทรัพย์ระดับพรีเมียม
+            </span>
+<div class="absolute bottom-3 left-3 right-3 flex items-center justify-between">
+<span class="font-label-lg text-label-lg font-bold text-white">The Horizon Pool Villa</span>
+<span class="font-label-sm text-label-sm text-secondary font-bold px-2 py-0.5 rounded bg-secondary/15">Sold Out</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow justify-between space-y-4">
+<!-- Metrics Badges -->
+<div class="grid grid-cols-3 gap-2 p-2.5 rounded-xl bg-surface-container text-center">
+<div>
+<span class="block font-headline-sm text-headline-sm font-extrabold text-secondary">8 ยูนิต</span>
+<span class="block font-label-sm text-label-sm text-text-secondary">ปิดการขายทั้งเฟส</span>
+</div>
+<div>
+<span class="block font-headline-sm text-headline-sm font-extrabold text-primary">฿280</span>
+<span class="block font-label-sm text-label-sm text-text-secondary">CPL นัดดูโครงการ</span>
+</div>
+<div>
+<span class="block font-headline-sm text-headline-sm font-extrabold text-tertiary">฿120M</span>
+<span class="block font-label-sm text-label-sm text-text-secondary">ยอดขายรวม</span>
+</div>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-text-primary font-bold mb-1">ปิดการขายบ้านหรูด้วย Instant Experience</h3>
+<p class="font-body-sm text-body-sm text-text-secondary">
+                ใช้ฟอร์ม Canvas โชว์ภาพ 360 องศา คัดกรองฐานลูกค้าระดับผู้บริหารและนักลงทุน เจาะกลุ่ม Expat และชาวไทยกำลังซื้อสูงจนสามารถ Sold Out เฟสแรกได้สำเร็จ
+              </p>
+</div>
+<div class="pt-3 flex items-center justify-between font-label-md text-label-md text-primary font-bold">
+<span class="flex items-center gap-1 group-hover:text-secondary">
+                อ่านกลยุทธ์ฉบับเต็ม <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</span>
+<span class="text-text-muted font-normal text-label-sm">ระยะเวลา: 5 เดือน</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- SECTION: WEBSITE & SALEPAGE PORTFOLIO SHOWCASE -->
+<section class="w-full py-20 bg-surface-container-lowest/60 border-t border-b border-white/5 relative overflow-hidden" id="website-portfolio">
+  <!-- Glowing Background Orbs -->
+  <div class="absolute -left-32 top-1/4 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl pointer-events-none"></div>
+  <div class="absolute -right-32 bottom-1/4 w-96 h-96 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+  <div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin relative z-10">
+    
+    <!-- Section Header -->
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+      <div>
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-300 font-label-sm text-label-sm font-bold uppercase tracking-wider mb-3 shadow-[0_0_15px_rgba(6,182,212,0.2)]">
+          <span class="material-symbols-outlined text-[16px] text-cyan-400">language</span>
+          FULL-STACK WEB &amp; SALEPAGE PORTFOLIO
+        </div>
+        <h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-text-primary font-extrabold tracking-tight">
+          ผลงานพัฒนา &amp; ออกแบบเว็บไซต์ <span class="bg-gradient-to-r from-cyan-300 via-sky-300 to-emerald-300 bg-clip-text text-transparent">เพิ่มยอดขาย (Website &amp; Salepage)</span>
+        </h2>
+        <p class="font-body-md text-body-md text-slate-300 mt-2.5 max-w-2xl font-normal leading-relaxed">
+          รวมผลงานการออกแบบเว็บไซต์ Salepage ปิดการขาย, E-Commerce, Corporate Web Apps ที่เน้น Conversion Rate สูง โหลดเร็วระดับ 99+ บน Google PageSpeed พร้อมติดตั้ง Conversions API (CAPI) และระบบติดตามแอดครบชุด
+        </p>
+      </div>
+      
+      <div class="flex items-center gap-3 shrink-0">
+        <a href="contact.html" class="px-5 py-3 rounded-xl bg-gradient-to-r from-cyan-400 to-emerald-400 text-slate-950 font-bold text-sm shadow-[0_0_20px_rgba(6,182,212,0.35)] hover:shadow-[0_0_30px_rgba(6,182,212,0.55)] hover:scale-105 transition-all duration-300 flex items-center gap-2">
+          <span class="material-symbols-outlined text-[20px]">web</span>
+          <span>ประเมินราคาทำเว็บไซต์ฟรี</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Category Filter Pills -->
+    <div class="flex items-center gap-2.5 overflow-x-auto no-scrollbar pb-4 mb-8 border-b border-white/10" id="web-portfolio-filters">
+      <button class="web-filter-pill active px-4 py-2 rounded-full font-label-md text-label-md font-bold bg-cyan-500 text-slate-950 shadow-md transition-all shrink-0 cursor-pointer" onclick="filterWebPortfolio('all', this)">
+        🌐 ทั้งหมด (All Web Projects)
+      </button>
+      <button class="web-filter-pill px-4 py-2 rounded-full font-label-md text-label-md font-medium bg-surface-container-high text-slate-300 hover:text-white hover:bg-slate-800 transition-all shrink-0 cursor-pointer" onclick="filterWebPortfolio('salepage', this)">
+        ⚡ Salepage ปิดการขาย (Ads Funnel)
+      </button>
+      <button class="web-filter-pill px-4 py-2 rounded-full font-label-md text-label-md font-medium bg-surface-container-high text-slate-300 hover:text-white hover:bg-slate-800 transition-all shrink-0 cursor-pointer" onclick="filterWebPortfolio('ecommerce', this)">
+        🛍️ E-Commerce &amp; Online Shop
+      </button>
+      <button class="web-filter-pill px-4 py-2 rounded-full font-label-md text-label-md font-medium bg-surface-container-high text-slate-300 hover:text-white hover:bg-slate-800 transition-all shrink-0 cursor-pointer" onclick="filterWebPortfolio('corporate', this)">
+        🏢 Corporate &amp; Brand Portal
+      </button>
+      <button class="web-filter-pill px-4 py-2 rounded-full font-label-md text-label-md font-medium bg-surface-container-high text-slate-300 hover:text-white hover:bg-slate-800 transition-all shrink-0 cursor-pointer" onclick="filterWebPortfolio('webapp', this)">
+        🚀 Web Application &amp; LMS
+      </button>
+    </div>
+
+    <!-- 6 Web Project Cards Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="web-portfolio-grid">
+
+      <!-- PROJECT 1: AURA CLINIC SALEPAGE -->
+      <div class="web-card salepage flex flex-col rounded-2xl bg-gradient-to-b from-slate-900/90 to-surface-container-high/70 border border-cyan-500/30 shadow-xl overflow-hidden group hover:border-cyan-400 hover:shadow-[0_0_30px_rgba(6,182,212,0.25)] transition-all duration-300">
+        <div class="relative h-56 w-full overflow-hidden bg-slate-950 p-3">
+          <div class="w-full h-full rounded-xl overflow-hidden relative border border-white/10 shadow-inner">
+            <img class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500" alt="Aura Skin Aesthetics Salepage" src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=800">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent"></div>
+            
+            <span class="absolute top-2.5 left-2.5 px-3 py-1 rounded-full bg-cyan-500/20 backdrop-blur-md text-cyan-300 border border-cyan-500/40 text-[11px] font-extrabold uppercase">
+              Salepage ปิดการขาย
+            </span>
+            
+            <div class="absolute top-2.5 right-2.5 px-2.5 py-1 rounded-md bg-emerald-500/20 backdrop-blur-md text-emerald-300 border border-emerald-500/40 text-[11px] font-extrabold flex items-center gap-1">
+              <span class="material-symbols-outlined text-[14px]">speed</span> 99/100 Speed
+            </div>
+
+            <div class="absolute bottom-2.5 left-3 right-3 flex items-center justify-between">
+              <span class="font-bold text-white text-base">Aura Clinic Aesthetics</span>
+              <span class="px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 font-bold text-xs border border-emerald-500/30">CVR 18.5%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-6 flex flex-col justify-between flex-grow gap-4">
+          <div class="flex flex-wrap gap-1.5">
+            <span class="px-2.5 py-0.5 rounded-md bg-slate-800 text-slate-300 text-[11px] font-semibold">Tailwind CSS</span>
+            <span class="px-2.5 py-0.5 rounded-md bg-slate-800 text-slate-300 text-[11px] font-semibold">Vanilla JS</span>
+            <span class="px-2.5 py-0.5 rounded-md bg-cyan-950 text-cyan-300 text-[11px] font-semibold">FB CAPI 9.8</span>
+            <span class="px-2.5 py-0.5 rounded-md bg-slate-800 text-slate-300 text-[11px] font-semibold">LINE Notify</span>
+          </div>
+
+          <div>
+            <h3 class="font-headline-sm text-headline-sm text-white font-bold mb-1.5 group-hover:text-cyan-300 transition-colors">
+              Salepage ศัลยกรรม &amp; ปรับรูปหน้า (High Ticket)
+            </h3>
+            <p class="text-xs text-slate-300 leading-relaxed font-normal">
+              ออกแบบ UX/UI เน้นดีไซน์กระจกวิเศษ Glassmorphism สั่งจองสิทธิ์มัดจำทางออนไลน์อัตโนมัติ ส่งข้อมูลทักไลน์หมอทันทีใน 1 วินาที
+            </p>
+          </div>
+
+          <div class="pt-3 border-t border-white/10 flex items-center justify-between">
+            <div class="flex items-center gap-1.5 text-emerald-400 font-bold text-xs">
+              <span class="material-symbols-outlined text-[16px]">trending_up</span>
+              <span>ยอดมัดจำออนไลน์ +380%</span>
+            </div>
+            <button onclick="openWebPreviewModal('Aura Clinic Aesthetics Salepage', 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1000', 'Salepage ปิดการขาย', '18.5% CVR', '99/100')" class="text-cyan-400 hover:text-cyan-300 font-bold text-xs flex items-center gap-1 cursor-pointer">
+              <span>ดูตัวอย่างเว็บ</span>
+              <span class="material-symbols-outlined text-[16px]">open_in_new</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROJECT 2: LUXE ARTISAN E-COMMERCE -->
+      <div class="web-card ecommerce flex flex-col rounded-2xl bg-gradient-to-b from-slate-900/90 to-surface-container-high/70 border border-cyan-500/30 shadow-xl overflow-hidden group hover:border-cyan-400 hover:shadow-[0_0_30px_rgba(6,182,212,0.25)] transition-all duration-300">
+        <div class="relative h-56 w-full overflow-hidden bg-slate-950 p-3">
+          <div class="w-full h-full rounded-xl overflow-hidden relative border border-white/10 shadow-inner">
+            <img class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500" alt="Luxe Artisan E-Commerce" src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=800">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent"></div>
+            
+            <span class="absolute top-2.5 left-2.5 px-3 py-1 rounded-full bg-amber-500/20 backdrop-blur-md text-amber-300 border border-amber-500/40 text-[11px] font-extrabold uppercase">
+              E-Commerce Store
+            </span>
+            
+            <div class="absolute top-2.5 right-2.5 px-2.5 py-1 rounded-md bg-emerald-500/20 backdrop-blur-md text-emerald-300 border border-emerald-500/40 text-[11px] font-extrabold flex items-center gap-1">
+              <span class="material-symbols-outlined text-[14px]">speed</span> 0.6s Load Time
+            </div>
+
+            <div class="absolute bottom-2.5 left-3 right-3 flex items-center justify-between">
+              <span class="font-bold text-white text-base">Lumière Minimal Wear</span>
+              <span class="px-2 py-0.5 rounded bg-amber-500/20 text-amber-300 font-bold text-xs border border-amber-500/30">ROAS 12.8x</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-6 flex flex-col justify-between flex-grow gap-4">
+          <div class="flex flex-wrap gap-1.5">
+            <span class="px-2.5 py-0.5 rounded-md bg-slate-800 text-slate-300 text-[11px] font-semibold">Next.js</span>
+            <span class="px-2.5 py-0.5 rounded-md bg-slate-800 text-slate-300 text-[11px] font-semibold">Shopify Engine</span>
+            <span class="px-2.5 py-0.5 rounded-md bg-cyan-950 text-cyan-300 text-[11px] font-semibold">Stripe / PromptPay</span>
+            <span class="px-2.5 py-0.5 rounded-md bg-slate-800 text-slate-300 text-[11px] font-semibold">Dynamic Catalog</span>
+          </div>
+
+          <div>
+            <h3 class="font-headline-sm text-headline-sm text-white font-bold mb-1.5 group-hover:text-cyan-300 transition-colors">
+              เว็บร้านค้าออนไลน์แฟชั่นพรีเมียม (Shopify Store)
+            </h3>
+            <p class="text-xs text-slate-300 leading-relaxed font-normal">
+              รองรับระบบชำระเงินตัดบัตรผ่อน 0% พร้อมระบบยิงแอดพิกเซล Dynamic Catalog Retargeting ดักจับคนละทิ้งตะกร้าสินค้าอัตโนมัติ
+            </p>
+          </div>
+
+          <div class="pt-3 border-t border-white/10 flex items-center justify-between">
+            <div class="flex items-center gap-1.5 text-emerald-400 font-bold text-xs">
+              <span class="material-symbols-outlined text-[16px]">trending_up</span>
+              <span>ยอดขายรวม +420%</span>
+            </div>
+            <button onclick="openWebPreviewModal('Lumière Minimal Wear E-Commerce', 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1000', 'E-Commerce Store', 'ROAS 12.8x', '0.6s Load')" class="text-cyan-400 hover:text-cyan-300 font-bold text-xs flex items-center gap-1 cursor-pointer">
+              <span>ดูตัวอย่างเว็บ</span>
+              <span class="material-symbols-outlined text-[16px]">open_in_new</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROJECT 3: MEDIHEALTH SUPPLEMENT SALEPAGE -->
+      <div class="web-card salepage flex flex-col rounded-2xl bg-gradient-to-b from-slate-900/90 to-surface-container-high/70 border border-cyan-500/30 shadow-xl overflow-hidden group hover:border-cyan-400 hover:shadow-[0_0_30px_rgba(6,182,212,0.25)] transition-all duration-300">
+        <div class="relative h-56 w-full overflow-hidden bg-slate-950 p-3">
+          <div class="w-full h-full rounded-xl overflow-hidden relative border border-white/10 shadow-inner">
+            <img class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500" alt="MediHealth Supplement Salepage" src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=800">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent"></div>
+            
+            <span class="absolute top-2.5 left-2.5 px-3 py-1 rounded-full bg-cyan-500/20 backdrop-blur-md text-cyan-300 border border-cyan-500/40 text-[11px] font-extrabold uppercase">
+              Salepage ปิดการขาย
+            </span>
+            
+            <div class="absolute top-2.5 right-2.5 px-2.5 py-1 rounded-md bg-emerald-500/20 backdrop-blur-md text-emerald-300 border border-emerald-500/40 text-[11px] font-extrabold flex items-center gap-1">
+              <span class="material-symbols-outlined text-[14px]">bolt</span> 1-Click Order
+            </div>
+
+            <div class="absolute bottom-2.5 left-3 right-3 flex items-center justify-between">
+              <span class="font-bold text-white text-base">MediHealth Supplement</span>
+              <span class="px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 font-bold text-xs border border-emerald-500/30">+310% Order</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-6 flex flex-col justify-between flex-grow gap-4">
+          <div class="flex flex-wrap gap-1.5">
+            <span class="px-2.5 py-0.5 rounded-md bg-slate-800 text-slate-300 text-[11px] font-semibold">Vite JS</span>
+            <span class="px-2.5 py-0.5 rounded-md bg-slate-800 text-slate-300 text-[11px] font-semibold">COD Form 1-Click</span>
+            <span class="px-2.5 py-0.5 rounded-md bg-cyan-950 text-cyan-300 text-[11px] font-semibold">Video Review Grid</span>
+            <span class="px-2.5 py-0.5 rounded-md bg-slate-800 text-slate-300 text-[11px] font-semibold">Meta CAPI</span>
+          </div>
+
+          <div>
+            <h3 class="font-headline-sm text-headline-sm text-white font-bold mb-1.5 group-hover:text-cyan-300 transition-colors">
+              Salepage สินค้าอาหารเสริม &amp; สุขภาพ COD
+            </h3>
+            <p class="text-xs text-slate-300 leading-relaxed font-normal">
+              ฟันแนลปิดการขายสินค้าอาหารเสริม รองรับการสั่งซื้อแบบเก็บเงินปลายทาง COD และสแกนคิวอาร์โอนเงินรวดเร็ว ลด Bounce Rate เหลือเพียง 12%
+            </p>
+          </div>
+
+          <div class="pt-3 border-t border-white/10 flex items-center justify-between">
+            <div class="flex items-center gap-1.5 text-emerald-400 font-bold text-xs">
+              <span class="material-symbols-outlined text-[16px]">trending_up</span>
+              <span>ออเดอร์เติบโต 3.1 เท่า</span>
+            </div>
+            <button onclick="openWebPreviewModal('MediHealth Supplement Salepage', 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1000', 'Salepage ปิดการขาย', '+310% Order', '100 Google Score')" class="text-cyan-400 hover:text-cyan-300 font-bold text-xs flex items-center gap-1 cursor-pointer">
+              <span>ดูตัวอย่างเว็บ</span>
+              <span class="material-symbols-outlined text-[16px]">open_in_new</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROJECT 4: HORIZON REAL ESTATE CORPORATE PORTAL -->
+      <div class="web-card corporate flex flex-col rounded-2xl bg-gradient-to-b from-slate-900/90 to-surface-container-high/70 border border-cyan-500/30 shadow-xl overflow-hidden group hover:border-cyan-400 hover:shadow-[0_0_30px_rgba(6,182,212,0.25)] transition-all duration-300">
+        <div class="relative h-56 w-full overflow-hidden bg-slate-950 p-3">
+          <div class="w-full h-full rounded-xl overflow-hidden relative border border-white/10 shadow-inner">
+            <img class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500" alt="Horizon Real Estate Portal" src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=800">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent"></div>
+            
+            <span class="absolute top-2.5 left-2.5 px-3 py-1 rounded-full bg-indigo-500/20 backdrop-blur-md text-indigo-300 border border-indigo-500/40 text-[11px] font-extrabold uppercase">
+              Corporate &amp; Brand Portal
+            </span>
+            
+            <div class="absolute top-2.5 right-2.5 px-2.5 py-1 rounded-md bg-emerald-500/20 backdrop-blur-md text-emerald-300 border border-emerald-500/40 text-[11px] font-extrabold flex items-center gap-1">
+              <span class="material-symbols-outlined text-[14px]">view_in_ar</span> 3D Virtual Tour
+            </div>
+
+            <div class="absolute bottom-2.5 left-3 right-3 flex items-center justify-between">
+              <span class="font-bold text-white text-base">Horizon Luxury Villa</span>
+              <span class="px-2 py-0.5 rounded bg-indigo-500/20 text-indigo-300 font-bold text-xs border border-indigo-500/30">CPL -48%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-6 flex flex-col justify-between flex-grow gap-4">
+          <div class="flex flex-wrap gap-1.5">
+            <span class="px-2.5 py-0.5 rounded-md bg-slate-800 text-slate-300 text-[11px] font-semibold">React Web App</span>
+            <span class="px-2.5 py-0.5 rounded-md bg-slate-800 text-slate-300 text-[11px] font-semibold">Google Maps API</span>
+            <span class="px-2.5 py-0.5 rounded-md bg-cyan-950 text-cyan-300 text-[11px] font-semibold">HubSpot CRM Sync</span>
+            <span class="px-2.5 py-0.5 rounded-md bg-slate-800 text-slate-300 text-[11px] font-semibold">SEO Top 3</span>
+          </div>
+
+          <div>
+            <h3 class="font-headline-sm text-headline-sm text-white font-bold mb-1.5 group-hover:text-cyan-300 transition-colors">
+              พอร์ทัลเว็บไซต์อสังหาริมทรัพย์ระดับลักชัวรี
+            </h3>
+            <p class="text-xs text-slate-300 leading-relaxed font-normal">
+              ดีไซน์หรูหราสำหรับโครงการบ้านและพูลวิลล่า พร้อมระบบนัดหมายเข้าชมโครงการแบบ 3D Interactive ช่วยดึง Lead ผู้ซื้อกำลังซื้อสูง
+            </p>
+          </div>
+
+          <div class="pt-3 border-t border-white/10 flex items-center justify-between">
+            <div class="flex items-center gap-1.5 text-emerald-400 font-bold text-xs">
+              <span class="material-symbols-outlined text-[16px]">trending_up</span>
+              <span>ต้นทุน Lead ลดลง 48%</span>
+            </div>
+            <button onclick="openWebPreviewModal('Horizon Luxury Villa Portal', 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1000', 'Corporate Portal', 'CPL -48%', 'SEO Rank #1')" class="text-cyan-400 hover:text-cyan-300 font-bold text-xs flex items-center gap-1 cursor-pointer">
+              <span>ดูตัวอย่างเว็บ</span>
+              <span class="material-symbols-outlined text-[16px]">open_in_new</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROJECT 5: PROEDU ONLINE LEARNING LMS WEB APP -->
+      <div class="web-card webapp flex flex-col rounded-2xl bg-gradient-to-b from-slate-900/90 to-surface-container-high/70 border border-cyan-500/30 shadow-xl overflow-hidden group hover:border-cyan-400 hover:shadow-[0_0_30px_rgba(6,182,212,0.25)] transition-all duration-300">
+        <div class="relative h-56 w-full overflow-hidden bg-slate-950 p-3">
+          <div class="w-full h-full rounded-xl overflow-hidden relative border border-white/10 shadow-inner">
+            <img class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500" alt="ProEdu Academy Web App" src="https://images.unsplash.com/photo-1501504905252-473c47e087f8?q=80&w=800">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent"></div>
+            
+            <span class="absolute top-2.5 left-2.5 px-3 py-1 rounded-full bg-purple-500/20 backdrop-blur-md text-purple-300 border border-purple-500/40 text-[11px] font-extrabold uppercase">
+              Web Application &amp; LMS
+            </span>
+            
+            <div class="absolute top-2.5 right-2.5 px-2.5 py-1 rounded-md bg-emerald-500/20 backdrop-blur-md text-emerald-300 border border-emerald-500/40 text-[11px] font-extrabold flex items-center gap-1">
+              <span class="material-symbols-outlined text-[14px]">school</span> 12K Students
+            </div>
+
+            <div class="absolute bottom-2.5 left-3 right-3 flex items-center justify-between">
+              <span class="font-bold text-white text-base">ProEdu Academy Hub</span>
+              <span class="px-2 py-0.5 rounded bg-purple-500/20 text-purple-300 font-bold text-xs border border-purple-500/30">Sales 5.2M฿</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-6 flex flex-col justify-between flex-grow gap-4">
+          <div class="flex flex-wrap gap-1.5">
+            <span class="px-2.5 py-0.5 rounded-md bg-slate-800 text-slate-300 text-[11px] font-semibold">Node.js / React</span>
+            <span class="px-2.5 py-0.5 rounded-md bg-slate-800 text-slate-300 text-[11px] font-semibold">Video Streaming</span>
+            <span class="px-2.5 py-0.5 rounded-md bg-cyan-950 text-cyan-300 text-[11px] font-semibold">Auto Cert Gen</span>
+            <span class="px-2.5 py-0.5 rounded-md bg-slate-800 text-slate-300 text-[11px] font-semibold">PromptPay API</span>
+          </div>
+
+          <div>
+            <h3 class="font-headline-sm text-headline-sm text-white font-bold mb-1.5 group-hover:text-cyan-300 transition-colors">
+              เว็บแอปพลิเคชันระบบคอร์สเรียนออนไลน์ (LMS)
+            </h3>
+            <p class="text-xs text-slate-300 leading-relaxed font-normal">
+              แพลตฟอร์มคอร์สเรียนออนไลน์พร้อมระบบตรวจข้อสอบ อัปโหลดวีดีโอความคมชัดสูง สตรีมไม่กระตุก พร้อมออกใบประกาศนียบัตรอัตโนมัติ
+            </p>
+          </div>
+
+          <div class="pt-3 border-t border-white/10 flex items-center justify-between">
+            <div class="flex items-center gap-1.5 text-emerald-400 font-bold text-xs">
+              <span class="material-symbols-outlined text-[16px]">trending_up</span>
+              <span>นักเรียนสะสม 12,000+ คน</span>
+            </div>
+            <button onclick="openWebPreviewModal('ProEdu Academy LMS Platform', 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1000', 'Web App LMS', '5.2M฿ Sales', '12K Users')" class="text-cyan-400 hover:text-cyan-300 font-bold text-xs flex items-center gap-1 cursor-pointer">
+              <span>ดูตัวอย่างเว็บ</span>
+              <span class="material-symbols-outlined text-[16px]">open_in_new</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROJECT 6: B2B GLOBAL INDUSTRIAL CATALOG -->
+      <div class="web-card corporate flex flex-col rounded-2xl bg-gradient-to-b from-slate-900/90 to-surface-container-high/70 border border-cyan-500/30 shadow-xl overflow-hidden group hover:border-cyan-400 hover:shadow-[0_0_30px_rgba(6,182,212,0.25)] transition-all duration-300">
+        <div class="relative h-56 w-full overflow-hidden bg-slate-950 p-3">
+          <div class="w-full h-full rounded-xl overflow-hidden relative border border-white/10 shadow-inner">
+            <img class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500" alt="B2B Global Industrial Supply Catalog" src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=800">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent"></div>
+            
+            <span class="absolute top-2.5 left-2.5 px-3 py-1 rounded-full bg-indigo-500/20 backdrop-blur-md text-indigo-300 border border-indigo-500/40 text-[11px] font-extrabold uppercase">
+              Corporate &amp; B2B Web
+            </span>
+            
+            <div class="absolute top-2.5 right-2.5 px-2.5 py-1 rounded-md bg-emerald-500/20 backdrop-blur-md text-emerald-300 border border-emerald-500/40 text-[11px] font-extrabold flex items-center gap-1">
+              <span class="material-symbols-outlined text-[14px]">description</span> Auto Quote
+            </div>
+
+            <div class="absolute bottom-2.5 left-3 right-3 flex items-center justify-between">
+              <span class="font-bold text-white text-base">Industrial Supply B2B</span>
+              <span class="px-2 py-0.5 rounded bg-indigo-500/20 text-indigo-300 font-bold text-xs border border-indigo-500/30">RFQ +190%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-6 flex flex-col justify-between flex-grow gap-4">
+          <div class="flex flex-wrap gap-1.5">
+            <span class="px-2.5 py-0.5 rounded-md bg-slate-800 text-slate-300 text-[11px] font-semibold">SEO Architecture</span>
+            <span class="px-2.5 py-0.5 rounded-md bg-slate-800 text-slate-300 text-[11px] font-semibold">Vanilla JS</span>
+            <span class="px-2.5 py-0.5 rounded-md bg-cyan-950 text-cyan-300 text-[11px] font-semibold">PDF RFQ Builder</span>
+            <span class="px-2.5 py-0.5 rounded-md bg-slate-800 text-slate-300 text-[11px] font-semibold">Admin Portal</span>
+          </div>
+
+          <div>
+            <h3 class="font-headline-sm text-headline-sm text-white font-bold mb-1.5 group-hover:text-cyan-300 transition-colors">
+              เว็บไซต์แคตตาล็อกสินค้า B2B &amp; ใบเสนอราคาอัตโนมัติ
+            </h3>
+            <p class="text-xs text-slate-300 leading-relaxed font-normal">
+              ระบบเว็บไซต์นำเข้าเครื่องจักรและอะไหล่อุตสาหกรรม พร้อมปุ่มออกใบเสนอราคา PDF อัตโนมัติช่วยลดเวลาทำงานทีมขายได้ 70%
+            </p>
+          </div>
+
+          <div class="pt-3 border-t border-white/10 flex items-center justify-between">
+            <div class="flex items-center gap-1.5 text-emerald-400 font-bold text-xs">
+              <span class="material-symbols-outlined text-[16px]">trending_up</span>
+              <span>ใบเสนอราคาเพิ่ม +190%</span>
+            </div>
+            <button onclick="openWebPreviewModal('Industrial Supply B2B Catalog', 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1000', 'Corporate B2B', 'RFQ +190%', '100 PageSpeed')" class="text-cyan-400 hover:text-cyan-300 font-bold text-xs flex items-center gap-1 cursor-pointer">
+              <span>ดูตัวอย่างเว็บ</span>
+              <span class="material-symbols-outlined text-[16px]">open_in_new</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- METHODOLOGY BREAKDOWN -->
+<section class="w-full py-16 bg-surface-container-low/40">
+<div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin">
+<div class="text-center max-w-3xl mx-auto mb-14">
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold tracking-widest">Growth Engine Secrets</span>
+<h2 class="font-headline-lg text-headline-lg text-text-primary font-extrabold mt-2">
+          3 กุญแจสำคัญ: เปลี่ยนเพจ Facebook ให้กลายเป็น "เครื่องจักรทำเงิน"
+        </h2>
+<p class="font-body-md text-body-md text-text-secondary mt-2">
+          อย่าปล่อยให้เพจของคุณเป็นแค่ "หน้าร้านที่ไม่มีคนเข้า" เราวางระบบทั้งหน้าบ้านและหลังบ้านให้ทำงานร่วมกันอย่างสมบูรณ์แบบ
+        </p>
+</div>
+<!-- 3 Key Pillars Bento -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Step 1: Conversion-First Fanpage -->
+<div class="p-8 rounded-3xl bg-surface-container-high/70 backdrop-blur-md relative overflow-hidden flex flex-col justify-between shadow-xl">
+<div class="w-14 h-14 rounded-2xl bg-primary-container text-on-primary-container flex items-center justify-center font-display-xl text-headline-md font-black mb-6 shadow-lg shadow-primary-container/20">
+            01
+          </div>
+<div class="flex-grow">
+<h3 class="font-headline-sm text-headline-sm text-text-primary font-bold mb-3">
+              “เน้น ขายได้จริง ไม่ใช่แค่สวย”
+            </h3>
+<p class="font-body-sm text-body-sm text-text-secondary mb-6 leading-relaxed">
+              เพจสวยอย่างเดียวไม่พอ เราออกแบบโครงสร้างคอนเทนต์ รูปภาพ และข้อความปิดการขาย เพื่อให้ <strong class="text-text-primary">"ลูกค้ากดทักทันที"</strong> สร้างความน่าเชื่อถือระดับสากล ไม่ใช่แค่โพสต์ทิ้งไว้
+            </p>
+<div class="space-y-2 font-label-md text-label-md text-on-surface-variant">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-secondary">check_circle</span>
+<span class="">รากฐานเพจมั่นคง น่าเชื่อถือ มีตัวตนชัดเจน</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-secondary">check_circle</span>
+<span class="">Content &amp; ภาพแบนเนอร์เน้น Action ไม่ใช่แค่ประดับ</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-secondary">check_circle</span>
+<span class="">วางปุ่มสั่งซื้อและทักแชทชัดเจนในทุกจุดสัมผัส</span>
+</div>
+</div>
+</div>
+<div class="mt-8 pt-4">
+<span class="px-3 py-1 rounded-full bg-surface-container font-label-sm text-label-sm text-primary font-semibold">
+              Conversion Architecture
+            </span>
+</div>
+</div>
+<!-- Step 2: Algorithmic Targeted Ads -->
+<div class="p-8 rounded-3xl bg-surface-container-high/70 backdrop-blur-md relative overflow-hidden flex flex-col justify-between shadow-xl">
+<div class="w-14 h-14 rounded-2xl bg-secondary text-on-secondary flex items-center justify-center font-display-xl text-headline-md font-black mb-6 shadow-lg shadow-secondary/20">
+            02
+          </div>
+<div class="flex-grow">
+<h3 class="font-headline-sm text-headline-sm text-text-primary font-bold mb-3">
+              “ยิงแอดแบบเข้าใจพฤติกรรมลูกค้า”
+            </h3>
+<p class="font-body-sm text-body-sm text-text-secondary mb-6 leading-relaxed">
+              เราคัดเลือกกลุ่มเป้าหมายจาก <strong class="text-text-primary">Data จริง ไม่ใช่เดาสุ่ม</strong> จัดการงบประมาณให้เกิดประสิทธิภาพสูงสุด และมีระบบ A/B Testing วิเคราะห์ปรับปรุงผลลัพธ์รายวัน
+            </p>
+<div class="space-y-2 font-label-md text-label-md text-on-surface-variant">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-secondary">check_circle</span>
+<span class="">กลุ่มเป้าหมายแม่นยำ ไม่เสียเงินให้คนไม่พร้อมซื้อ</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-secondary">check_circle</span>
+<span class="">Data Analytics &amp; CAPI ติดตามผลลัพธ์แม่นยำ 100%</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-secondary">check_circle</span>
+<span class="">คุมงบประมาณให้ได้ CPL ต่ำที่สุดตลอด 24 ชม.</span>
+</div>
+</div>
+</div>
+<div class="mt-8 pt-4">
+<span class="px-3 py-1 rounded-full bg-surface-container font-label-sm text-label-sm text-secondary font-semibold">
+              Data-Driven Precision
+            </span>
+</div>
+</div>
+<!-- Step 3: Turnkey Money Machine -->
+<div class="p-8 rounded-3xl bg-surface-container-high/70 backdrop-blur-md relative overflow-hidden flex flex-col justify-between shadow-xl">
+<div class="w-14 h-14 rounded-2xl bg-tertiary-container text-on-tertiary-container flex items-center justify-center font-display-xl text-headline-md font-black mb-6 shadow-lg shadow-tertiary-container/20">
+            03
+          </div>
+<div class="flex-grow">
+<h3 class="font-headline-sm text-headline-sm text-text-primary font-bold mb-3">
+              “เหมาะกับทุกธุรกิจ สร้างกำไรต่อเนื่อง”
+            </h3>
+<p class="font-body-sm text-body-sm text-text-secondary mb-6 leading-relaxed">
+              ไม่ว่าคุณจะเป็นร้านค้าออนไลน์, ธุรกิจ SME, คลินิก, ร้านอาหาร, แฟชั่น หรือ B2B เรามีแผนที่ความสำเร็จที่ทดสอบแล้วว่าสร้างกำไรได้อย่างสม่ำเสมอ
+            </p>
+<div class="space-y-2 font-label-md text-label-md text-on-surface-variant">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-secondary">check_circle</span>
+<span class="">เพจน่าเชื่อถือขึ้นทันที ลูกค้ากล้าโอนยอดใหญ่</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-secondary">check_circle</span>
+<span class="">ลูกค้าทักเพิ่มขึ้นต่อเนื่องทุกวัน ไม่เหงาแชท</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-secondary">check_circle</span>
+<span class="">ลดต้นทุนโฆษณา สร้างอัตรากำไรสุทธิสูงขึ้น</span>
+</div>
+</div>
+</div>
+<div class="mt-8 pt-4">
+<span class="px-3 py-1 rounded-full bg-surface-container font-label-sm text-label-sm text-tertiary font-semibold">
+              Sustainable Scalability
+            </span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CLIENT TESTIMONIALS & TRUST SECTION -->
+<section class="w-full py-16">
+<div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+<div>
+<span class="font-label-sm text-label-sm text-secondary uppercase font-bold tracking-widest">Verified Reviews</span>
+<h2 class="font-headline-lg text-headline-lg text-text-primary font-extrabold mt-1">เสียงยืนยันจริงจากผู้บริหารและเจ้าของธุรกิจ</h2>
+</div>
+<div class="flex items-center gap-2">
+<div class="flex text-tertiary">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-label-md text-label-md text-text-primary font-bold">4.98 / 5.0 (จาก 480+ แบรนด์)</span>
+</div>
+</div>
+<!-- Testimonial Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="p-6 rounded-2xl bg-surface-container-high/60 backdrop-blur-md flex flex-col justify-between shadow-lg">
+<div>
+<div class="flex items-center gap-1 text-tertiary mb-3">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface mb-6">
+              "ประทับใจความโปรของทีม FB PRO มากครับ รีพอร์ตตัวเลขชัดเจนตรงไปตรงมา ไม่หมกเม็ด จากยอดขายร้านอาหารที่ซบเซาหลังโควิด ตอนนี้สาขากระจาย 3 ที่และกำลังขยายสาขาที่ 4 แนะนำเลยครับสำหรับคนอยากได้ยอดขายจริง"
+            </p>
+</div>
+<div class="flex items-center gap-3 pt-4">
+<div class="w-12 h-12 rounded-full overflow-hidden shrink-0">
+<img class="w-full h-full object-cover" data-alt="Thai male business owner in his 30s dressed in stylish hospitality restaurant uniform, warm ambient lighting, looking confident and smiling." src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=400">
+</div>
+<div>
+<h3 class="font-label-lg text-label-lg text-text-primary font-bold">คุณธนภัทร สุวรรณเวช</h3>
+<p class="font-body-sm text-body-sm text-text-secondary">เจ้าของแฟรนไชส์ The Craft Diner Group</p>
+</div>
+</div>
+</div>
+<div class="p-6 rounded-2xl bg-surface-container-high/60 backdrop-blur-md flex flex-col justify-between shadow-lg">
+<div>
+<div class="flex items-center gap-1 text-tertiary mb-3">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface mb-6">
+              "เปลี่ยนเอเจนซี่มา 4 เจ้าใน 2 ปี มาจบที่นี่จริงๆ ค่ะ ทีมงานวิเคราะห์ Ads Manager ให้ละเอียดยิบ รู้เลยว่าเงินที่เคยละลายน้ำไปอยู่ตรงไหน พอทำตามสเต็ปยอด ROAS พุ่งขึ้นมา 12 เท่าแบบไม่น่าเชื่อ"
+            </p>
+</div>
+<div class="flex items-center gap-3 pt-4">
+<div class="w-12 h-12 rounded-full overflow-hidden shrink-0">
+<img class="w-full h-full object-cover" data-alt="Thai female entrepreneur founder in minimalist elegant designer suit, bright professional portrait lighting, smart watch, smiling enthusiastically." src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=400">
+</div>
+<div>
+<h3 class="font-label-lg text-label-lg text-text-primary font-bold">คุณศิรินดา ธรรมเจริญ</h3>
+<p class="font-body-sm text-body-sm text-text-secondary">ผู้ก่อตั้งแบรนด์ LUMIÈRE Fashion</p>
+</div>
+</div>
+</div>
+<div class="p-6 rounded-2xl bg-surface-container-high/60 backdrop-blur-md flex flex-col justify-between shadow-lg">
+<div>
+<div class="flex items-center gap-1 text-tertiary mb-3">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface mb-6">
+              "ธุรกิจ B2B แฟรนไชส์เคยคิดว่า Facebook ยิงไม่ได้ผล แต่ทีมนี้วาง Funnel ตั้งแต่ Educate ลูกค้าจนนัดสัมมนาปิดยอดได้ 22 สาขาในครึ่งปี มูลค่าสัญญาเกิน 35 ล้าน คุ้มค่าค่าจ้างเกินร้อยเท่าครับ"
+            </p>
+</div>
+<div class="flex items-center gap-3 pt-4">
+<div class="w-12 h-12 rounded-full overflow-hidden shrink-0">
+<img class="w-full h-full object-cover" data-alt="Thai senior male managing director in dark blue blazer, corporate tech executive look, confident pose in modern office background." src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=400">
+</div>
+<div>
+<h3 class="font-label-lg text-label-lg text-text-primary font-bold">คุณกิตติศักดิ์ พัฒนวรกุล</h3>
+<p class="font-body-sm text-body-sm text-text-secondary">กรรมการผู้จัดการ QuickWash Systems</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA CONSULTATION & AUDIT PROMOTION BANNER -->
+<section class="w-full py-16 relative overflow-hidden">
+<div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin">
+<div class="rounded-3xl bg-gradient-to-br from-surface-container-high via-surface-container to-surface-dim p-8 md:p-12 lg:p-16 relative overflow-hidden shadow-2xl text-center flex flex-col items-center">
+<!-- Glowing Backdrops inside card -->
+<div class="absolute -top-24 -left-24 w-80 h-80 bg-primary/20 rounded-full blur-3xl pointer-events-none"></div>
+<div class="absolute -bottom-24 -right-24 w-80 h-80 bg-secondary/20 rounded-full blur-3xl pointer-events-none"></div>
+<div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-secondary-container/20 text-secondary font-label-md text-label-md font-bold mb-6">
+<span class="material-symbols-outlined text-[18px]">bolt</span>
+          สิทธิ์ประเมินเพจและค่าโฆษณาฟรี 10 ธุรกิจต่อสัปดาห์
+        </div>
+<h2 class="font-display-xl text-display-xl text-text-primary font-black tracking-tight max-w-3xl mb-4 leading-tight">
+          อยากเห็นตัวเลขแบบนี้ใน <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">ธุรกิจของคุณ</span> ใช่ไหม?
+        </h2>
+<p class="font-body-lg text-body-lg text-text-secondary max-w-2xl mb-8 leading-relaxed">
+          รับคำปรึกษาและวิเคราะห์ช่องโหว่เพจ/แอด Facebook ฟรีมูลค่า 15,000 บาท โดยผู้เชี่ยวชาญระดับ Meta Certified เพื่อค้นหาโอกาสเติบโตแบบก้าวกระโดดในอุตสาหกรรมของคุณ
+        </p>
+<!-- CTA Buttons -->
+<div class="flex flex-col sm:flex-row items-center gap-4 w-full justify-center max-w-md">
+<a class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-secondary text-on-secondary font-label-lg text-label-lg font-bold shadow-xl shadow-secondary/30 hover:scale-[1.03] active:scale-[0.98] transition-all" data-path="consultation-audit" href="#">
+<span class="material-symbols-outlined text-[20px]">assignment_turned_in</span>
+            นัดตรวจสุขภาพเพจฟรี (Audit Free)
+          </a>
+<a class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-full bg-surface-container-highest text-on-surface hover:bg-surface-bright font-label-lg text-label-lg font-bold transition-all" data-path="contact" href="#">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+            ปรึกษาทีมงานทาง LINE
+          </a>
+</div>
+<div class="mt-8 flex flex-wrap items-center justify-center gap-6 font-label-sm text-label-sm text-text-secondary">
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[16px]">check</span> ไม่มีค่าใช้จ่ายแอบแฝง
+          </span>
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[16px]">check</span> ทราบผลวิเคราะห์ใน 24 ชม.
+          </span>
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[16px]">check</span> แผนปฏิบัติจริง ปรับใช้ได้ทันที
+          </span>
+</div>
+</div>
+</div>
+</section>
+</div>
+<script>
+  function filterCases(category, element) {
+    const tabs = document.querySelectorAll('.filter-tab');
+    tabs.forEach(tab => {
+      tab.classList.remove('bg-primary-container', 'text-on-primary-container', 'font-bold', 'shadow-lg', 'shadow-primary-container/20');
+      tab.classList.add('bg-surface-container-high', 'text-text-secondary');
+    });
+
+    element.classList.remove('bg-surface-container-high', 'text-text-secondary');
+    element.classList.add('bg-primary-container', 'text-on-primary-container', 'font-bold', 'shadow-lg', 'shadow-primary-container/20');
+
+    const cards = document.querySelectorAll('.case-card');
+    cards.forEach(card => {
+      if (category === 'all' || card.classList.contains(category)) {
+        card.style.display = 'flex';
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  }
+</script></main>
+
+<footer class="w-full bg-surface-container-lowest/90 border-t border-white/10 pt-16 pb-12 shadow-[0_-1px_25px_rgba(0,0,0,0.6)] backdrop-blur-xl">
+  <div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin">
+    <!-- Main 4-Column Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-12 pb-12 border-b border-white/10">
+      
+      <!-- Col 1: Brand Info & Badges -->
+      <div class="lg:col-span-4 flex flex-col gap-4">
+        <div class="flex items-center gap-3">
+          <div class="h-10 w-10 rounded-xl bg-gradient-to-br from-cyan-400 to-emerald-400 p-0.5 shadow-[0_0_15px_rgba(6,182,212,0.35)] flex items-center justify-center shrink-0">
+  <div class="w-full h-full bg-slate-950 rounded-[10px] flex items-center justify-center font-bold text-cyan-400 text-sm">FB</div>
+</div>
+          <div class="flex flex-col">
+            <span class="text-xl font-extrabold text-text-primary tracking-tight font-headline-sm">FB PRO MARKETING</span>
+            <span class="text-xs font-bold uppercase text-primary tracking-widest font-label-sm">High-Performance Agency</span>
+          </div>
+        </div>
+        <p class="font-body-sm text-body-sm text-slate-300 leading-relaxed max-w-sm font-normal">
+          ผู้นำด้านการตลาด Facebook และการยิงแอดสร้างยอดขายที่วัดผลได้จริง ยกระดับยอดขายธุรกิจด้วย Data-Driven Framework และ Creative Performance ระดับสากล
+        </p>
+        <div class="flex items-center gap-2.5 pt-1">
+          <div class="px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-bold flex items-center gap-1.5 shadow-[0_0_12px_rgba(16,185,129,0.2)]">
+            <span class="material-symbols-outlined text-[16px]">verified</span>
+            <span>Meta Certified</span>
+          </div>
+          <div class="px-3.5 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-bold flex items-center gap-1.5 shadow-[0_0_12px_rgba(245,158,11,0.2)]">
+            <span class="material-symbols-outlined text-[16px]">military_tech</span>
+            <span>Top ROAS Agency</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Col 2: Services List -->
+      <div class="lg:col-span-2 flex flex-col gap-3">
+        <h4 class="text-sm font-bold text-white uppercase tracking-wider border-l-2 border-primary pl-2.5 mb-1 font-label-lg">บริการหลัก</h4>
+        <ul class="flex flex-col gap-2.5 font-body-sm text-body-sm text-slate-300">
+          <li><a href="#" data-path="services" class="hover:text-primary transition-colors hover:translate-x-1 duration-200 inline-block">รับดูแลและวางแผนเพจ</a></li>
+          <li><a href="#" data-path="services" class="hover:text-primary transition-colors hover:translate-x-1 duration-200 inline-block">ยิงแอด Facebook Ads ขั้นสูง</a></li>
+          <li><a href="#" data-path="services" class="hover:text-primary transition-colors hover:translate-x-1 duration-200 inline-block">ผลิต Content &amp; Video Ads</a></li>
+          <li><a href="#" data-path="services" class="hover:text-primary transition-colors hover:translate-x-1 duration-200 inline-block">ปรับปรุง Salepage &amp; Conversion</a></li>
+          <li><a href="#" data-path="services" class="hover:text-primary transition-colors hover:translate-x-1 duration-200 inline-block">ระบบวิเคราะห์ Tracking &amp; CAPI</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 3: Contact Details -->
+      <div class="lg:col-span-3 flex flex-col gap-3">
+        <h4 class="text-sm font-bold text-white uppercase tracking-wider border-l-2 border-emerald-400 pl-2.5 mb-1 font-label-lg">ติดต่อและปรึกษาทีมงาน</h4>
+        <ul class="flex flex-col gap-3 font-body-sm text-body-sm text-slate-300">
+          <li>
+            <a onclick="openLineModal()" class="flex items-center gap-2.5 hover:text-[#06C755] transition-colors cursor-pointer group">
+              <span class="w-7 h-7 rounded-lg bg-[#06C755]/15 text-[#06C755] flex items-center justify-center shrink-0 border border-[#06C755]/30 group-hover:scale-110 transition-transform">
+                <span class="material-symbols-outlined text-[16px]">chat</span>
+              </span>
+              <span class="font-medium">LINE Official: <strong class="text-white font-bold">@fbpromarketing</strong></span>
+            </a>
+          </li>
+          <li>
+            <a href="tel:02888XXXX" class="flex items-center gap-2.5 hover:text-cyan-400 transition-colors group">
+              <span class="w-7 h-7 rounded-lg bg-cyan-500/15 text-cyan-400 flex items-center justify-center shrink-0 border border-cyan-500/30 group-hover:scale-110 transition-transform">
+                <span class="material-symbols-outlined text-[16px]">call</span>
+              </span>
+              <span class="font-medium">02-888-XXXX / 098-765-XXXX</span>
+            </a>
+          </li>
+          <li>
+            <a href="mailto:contact@fbpromarketing.co" class="flex items-center gap-2.5 hover:text-amber-400 transition-colors group">
+              <span class="w-7 h-7 rounded-lg bg-amber-500/15 text-amber-400 flex items-center justify-center shrink-0 border border-amber-500/30 group-hover:scale-110 transition-transform">
+                <span class="material-symbols-outlined text-[16px]">mail</span>
+              </span>
+              <span class="font-medium">contact@fbpromarketing.co</span>
+            </a>
+          </li>
+          <li>
+            <div class="flex items-center gap-2.5">
+              <span class="w-7 h-7 rounded-lg bg-slate-800 text-slate-400 flex items-center justify-center shrink-0 border border-slate-700">
+                <span class="material-symbols-outlined text-[16px]">schedule</span>
+              </span>
+              <span class="font-medium">จันทร์ - ศุกร์: 09:00 - 18:30 น.</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Col 4: Audit Free CTA -->
+      <div class="lg:col-span-3 flex flex-col gap-3">
+        <h4 class="text-sm font-bold text-white uppercase tracking-wider border-l-2 border-primary pl-2.5 mb-1 font-label-lg">นัดตรวจ AUDIT เพจฟรี</h4>
+        <p class="font-body-sm text-body-sm text-slate-300 leading-relaxed font-normal">
+          ลงทะเบียนรับสิทธิ์วิเคราะห์เพจและแผนประหยัดค่าแอดมูลค่า 15,000 บาท ฟรีจำนวนจำกัด
+        </p>
+        <a href="contact.html" data-path="consultation-audit" class="mt-2 w-full py-3 px-4 rounded-xl font-bold text-sm bg-gradient-to-r from-cyan-400 via-primary to-emerald-400 text-slate-950 hover:brightness-110 shadow-[0_0_20px_rgba(76,215,246,0.35)] hover:shadow-[0_0_30px_rgba(76,215,246,0.55)] transition-all duration-300 flex items-center justify-center gap-2 cursor-pointer text-center">
+          <span class="material-symbols-outlined text-[20px]">event_available</span>
+          <span>จองคิวตรวจสุขภาพโฆษณา</span>
+        </a>
+      </div>
+
+    </div>
+
+    <!-- Sub-Footer Copyright Bar -->
+    <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 font-body-sm text-body-sm text-slate-400">
+      <p class="font-medium">© 2025 FB PRO MARKETING. All rights reserved.</p>
+      <div class="flex items-center gap-6 font-label-sm text-label-sm">
+        <a href="#" data-path="privacy-policy" class="hover:text-white transition-colors">นโยบายความเป็นส่วนตัว</a>
+        <a href="#" data-path="terms-of-service" class="hover:text-white transition-colors">เงื่อนไขการให้บริการ</a>
+        <a href="#" data-path="contact" class="hover:text-white transition-colors">ติดต่อเรา</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="fixed bottom-6 right-6 z-50 flex flex-col items-end group select-none"><div class="mb-3 hidden group-hover:flex flex-col gap-1.5 p-3.5 rounded-2xl bg-surface-card/95 backdrop-blur-xl border border-surface-glass-border shadow-2xl transition-all duration-300 transform -translate-y-2 group-hover:translate-y-0 w-64"><div class="flex items-center gap-2.5"><div class="relative"><div class="w-8 h-8 rounded-xl bg-[#06C755]/20 p-1 flex items-center justify-center shrink-0"><img src="/line-icon.png" alt="LINE" class="w-full h-full object-contain"></div><span class="absolute -bottom-0.5 -right-0.5 w-2.5 h-2.5 rounded-full bg-secondary border-2 border-surface"></span></div><div><p class="font-label-md text-label-md text-text-primary font-bold leading-tight">ทีมงาน FB Pro Official</p><p class="font-label-sm text-label-sm text-secondary leading-tight flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>ออนไลน์ • ตอบใน 3 นาที</p></div></div><p class="font-body-sm text-body-sm text-text-secondary mt-1 border-t border-surface-variant/40 pt-2 leading-snug">ปรึกษาวางแผนแอดและตรวจสุขภาพเพจฟรี ทักคุยกับ Growth Specialist ได้ทันที</p></div><div class="relative flex items-center gap-3"><button onclick="openLineModal()" class="flex items-center gap-3 pl-3.5 pr-5 py-3 rounded-full bg-[#06C755] hover:bg-[#05b34c] text-white font-bold shadow-[0_4px_25px_rgba(6,199,85,0.45)] hover:shadow-[0_6px_30px_rgba(6,199,85,0.65)] hover:scale-105 active:scale-95 transition-all duration-300 cursor-pointer group"><div class="relative flex items-center justify-center w-7 h-7 shrink-0"><img src="/line-icon.png" alt="LINE" class="w-full h-full object-contain"><span class="absolute -top-1 -right-1 flex h-2.5 w-2.5"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-white opacity-75"></span><span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-white"></span></span></div><div class="flex flex-col text-left"><span class="font-label-sm text-label-sm text-white/90 leading-none uppercase tracking-wide">LINE Official</span><span class="font-label-lg text-label-lg leading-tight mt-0.5">แชทปรึกษาผู้เชี่ยวชาญ</span></div></button><div class="absolute -top-1.5 -left-1.5 px-1.5 py-0.5 rounded-full bg-[#EF4444] text-white font-label-sm text-label-sm font-extrabold shadow-md border border-surface pointer-events-none">1</div></div></div></body></html>

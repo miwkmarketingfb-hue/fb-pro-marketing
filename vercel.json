@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/admin", "destination": "/admin.html" },
+    { "source": "/pricing", "destination": "/pricing.html" },
+    { "source": "/case-studies", "destination": "/case-studies.html" },
+    { "source": "/website-portfolio", "destination": "/website-portfolio.html" },
+    { "source": "/articles", "destination": "/articles.html" },
+    { "source": "/contact", "destination": "/contact.html" }
+  ]
+}
