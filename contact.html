@@ -653,19 +653,20 @@ tailwind.config={darkMode:"class",theme:{extend:{"colors":{"tertiary-fixed":"#c4
     const form = document.getElementById('auditForm');
     if (form && sb) {
       form.addEventListener('submit', async function () {
-        const fd = new FormData(form);
-        const textInputs = Array.from(form.querySelectorAll('input:not([type="hidden"]):not([type="checkbox"]):not([type="radio"])'));
-        const activeBudgetBtn = form.querySelector('button.border-primary, button.bg-primary, button.text-primary, [data-budget].active');
+        const bottlenecks = Array.from(form.querySelectorAll('input[name="bottlenecks"]:checked')).map(cb => cb.value);
+        const adSpendEl = form.querySelector('input[name="ad_spend"]:checked');
+        const notesVal = (document.getElementById('contactNotes')?.value || '').trim();
         const payload = {
-          contact_name: (fd.get('name') || fd.get('contact_name') || textInputs[0]?.value || '').toString().trim(),
-          phone: (fd.get('phone') || textInputs[1]?.value || '').toString().trim(),
-          line_id: (fd.get('line_id') || fd.get('lineId') || textInputs[2]?.value || '').toString().trim(),
-          fanpage_url: (fd.get('fanpage_url') || fd.get('page_url') || textInputs[3]?.value || '').toString().trim(),
-          industry: (fd.get('industry') || form.querySelector('select')?.value || '').toString().trim(),
-          ad_spend: (fd.get('budget') || fd.get('ad_spend') || activeBudgetBtn?.innerText?.replace(/\s+/g, ' ')?.trim() || '').toString().trim(),
-          pain_points: [],
-          preferred_date: '',
-          preferred_time: ''
+          contact_name: (document.getElementById('contactName')?.value || '').trim(),
+          phone: (document.getElementById('contactPhone')?.value || '').trim(),
+          line_id: (document.getElementById('contactLine')?.value || '').trim(),
+          fanpage_url: (document.getElementById('contactPageUrl')?.value || '').trim(),
+          industry: (document.getElementById('contactCategory')?.value || '').trim(),
+          ad_spend: adSpendEl ? adSpendEl.value : '',
+          pain_points: bottlenecks,
+          notes: notesVal,
+          preferred_date: (document.getElementById('selectedBookingDate')?.value || '').trim(),
+          preferred_time: (document.getElementById('selectedBookingTime')?.value || '').trim()
         };
         const { error } = await sb.from('audit_bookings').insert([payload]);
         await sb.from('leads').insert([{
