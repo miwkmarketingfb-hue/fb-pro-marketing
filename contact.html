@@ -667,6 +667,21 @@ tailwind.config={darkMode:"class",theme:{extend:{"colors":{"tertiary-fixed":"#c4
           preferred_time: ''
         };
         const { error } = await sb.from('audit_bookings').insert([payload]);
+        await sb.from('leads').insert([{
+          business_name: payload.fanpage_url,
+          contact_name: payload.contact_name,
+          phone: payload.phone,
+          line_id: payload.line_id,
+          budget: payload.ad_spend,
+          notes: payload.industry,
+          source: 'contact.html',
+          status: 'NEW'
+        }]);
+        fetch('/api/line-notify', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        }).catch(e => console.error('LINE notify error:', e));
         if (error) console.error('Supabase insert error:', error);
       });
     }
