@@ -35,27 +35,7 @@
         box-shadow: 0 14px 28px -10px rgba(24, 119, 242, 0.22);
       }
     }
-    #ux-roi-fab {
-      position: fixed; left: 16px; bottom: 20px; z-index: 9990;
-      display: inline-flex; align-items: center; gap: 6px;
-      padding: 10px 14px; border-radius: 9999px;
-      background: linear-gradient(135deg, #1877f2, #2563eb); color: #fff;
-      font-size: 13px; font-weight: 700; border: none; cursor: pointer;
-      box-shadow: 0 8px 20px rgba(24, 119, 242, 0.35);
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
-    }
-    #ux-roi-fab:hover { transform: translateY(-2px); box-shadow: 0 12px 24px rgba(24, 119, 242, 0.45); }
-    #ux-roi-panel {
-      position: fixed; left: 16px; bottom: 72px; z-index: 9991;
-      width: min(320px, calc(100vw - 32px));
-      background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px;
-      padding: 16px; box-shadow: 0 20px 40px rgba(15, 23, 42, 0.16);
-      font-family: inherit; color: #0f172a;
-      display: none;
-    }
-    #ux-roi-panel.open { display: block; animation: uxPop 0.2s ease; }
-    @keyframes uxPop { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
-    #ux-roi-slider { width: 100%; accent-color: #1877f2; cursor: pointer; }
+    #ux-roi-fab, #ux-roi-panel { display: none !important; }
   `;
   document.head.appendChild(style);
 
