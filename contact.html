@@ -717,13 +717,23 @@ table{max-width:100%}
           preferred_time: (document.getElementById('selectedBookingTime')?.value || '').trim()
         };
         const { error } = await sb.from('audit_bookings').insert([payload]);
+        const bookingPlatform = (document.getElementById('selectedBookingPlatform')?.value || '').trim();
+        const bookingSummary = (document.getElementById('selectedBookingSummary')?.value || '').trim();
+        const bookingParts = [];
+        if (bookingSummary) bookingParts.push('นัดตรวจสด: ' + bookingSummary);
+        else if (payload.preferred_date || payload.preferred_time) {
+          bookingParts.push('นัดตรวจสด: ' + [payload.preferred_date, payload.preferred_time, bookingPlatform].filter(Boolean).join(' '));
+        }
+        if (payload.industry) bookingParts.push('ธุรกิจ: ' + payload.industry);
+        if (payload.pain_points && payload.pain_points.length) bookingParts.push('ปัญหา: ' + payload.pain_points.join(', '));
+        if (payload.notes) bookingParts.push('เป้าหมาย: ' + payload.notes);
         await sb.from('leads').insert([{
           business_name: payload.fanpage_url,
           contact_name: payload.contact_name,
           phone: payload.phone,
           line_id: payload.line_id,
           budget: payload.ad_spend,
-          notes: payload.industry,
+          notes: bookingParts.join(' | '),
           source: 'contact.html',
           status: 'NEW'
         }]);
