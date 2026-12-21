@@ -741,7 +741,7 @@ table{max-width:100%}
         fetch('/api/line-notify', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(payload)
+          body: JSON.stringify({ ...payload, booking_platform: bookingPlatform, booking_summary: bookingSummary })
         }).catch(e => console.error('LINE notify error:', e));
         if (error) console.error('Supabase insert error:', error);
       });
