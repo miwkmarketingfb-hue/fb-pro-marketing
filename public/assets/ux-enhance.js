@@ -2,6 +2,19 @@
   // 1. Inject lightweight CSS for Progress Bar, Reveal, Hover Lift & ROI Calculator
   const style = document.createElement('style');
   style.textContent = `
+    #page-blue-swipe { display: none !important; }
+    @keyframes uxPageEnter {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    main {
+      animation: uxPageEnter 0.28s cubic-bezier(.22,1,.36,1) both;
+      transition: opacity 0.18s ease, transform 0.18s ease;
+    }
+    body.ux-page-exit main {
+      opacity: 0 !important;
+      transform: translateY(-6px) !important;
+    }
     #ux-scroll-progress {
       position: fixed; top: 0; left: 0; height: 3px; width: 0%;
       background: linear-gradient(90deg, #1877f2, #3b82f6, #06b6d4);
