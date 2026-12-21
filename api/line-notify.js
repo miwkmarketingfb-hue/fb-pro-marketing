@@ -3,8 +3,12 @@ export default async function handler(req, res) {
     return res.status(405).json({ error: 'Method not allowed' });
   }
 
-  const LINE_USER_ID = 'U2b65a653e0742062372ca34b4634efcd';
-  const LINE_TOKEN = 'rlDwVh6eNVyLmlZQ0aP9j/wnZykhxs7pjUSBWOmgGl2C9qSTxw5U1AVuO2qdBz26nDUMTQTXWZ1QrmAzx8VrS/XD9aNAtN+68ZMbeDxIe9uLzFsEtW9mmD/3VooznyF3W7cyiqDVExX1YMKuffa9UgdB04t89/1O/w1cDnyilFU=';
+  const LINE_USER_ID = process.env.LINE_USER_ID;
+  const LINE_TOKEN = process.env.LINE_CHANNEL_ACCESS_TOKEN;
+
+  if (!LINE_USER_ID || !LINE_TOKEN) {
+    return res.status(500).json({ error: 'Missing LINE_USER_ID or LINE_CHANNEL_ACCESS_TOKEN in Vercel Environment Variables' });
+  }
 
   const { contact_name, phone, line_id, fanpage_url, industry, ad_spend, pain_points, notes } = req.body || {};
 
