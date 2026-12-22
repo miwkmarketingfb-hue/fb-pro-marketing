@@ -799,4 +799,53 @@ table{max-width:100%}
   </div>
 </footer>
 <script src="/assets/ux-enhance.js" defer></script>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+  (function () {
+    const SUPABASE_URL = 'https://svbsituuefhmlqemzdnv.supabase.co';
+    const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InN2YnNpdHV1ZWZobWxxZW16ZG52Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc0Njc0NDgsImV4cCI6MjExMzA0MzQ0OH0.W_UPQNOGnXkTzvhPDcFVRsN5v2z2zQdqJvG8s2TGq6E';
+    const sb = window.supabase ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
+    const form = document.getElementById('auditBookingForm');
+    if (form && !form.dataset.sbBound) {
+      form.dataset.sbBound = '1';
+      form.addEventListener('submit', async function () {
+        const biz = (document.getElementById('bizName')?.value || '').trim();
+        const name = (document.getElementById('contactName')?.value || '').trim();
+        const phone = (document.getElementById('phone')?.value || '').trim();
+        const lineId = (document.getElementById('lineId')?.value || '').trim();
+        const budget = (document.getElementById('budgetRange')?.value || '').trim();
+        const payload = {
+          contact_name: name,
+          phone: phone,
+          line_id: lineId,
+          fanpage_url: biz,
+          industry: 'ประเมินเพจจากหน้าแรก',
+          ad_spend: budget,
+          pain_points: [],
+          notes: 'กรอกจากฟอร์มหน้าแรก (index.html)'
+        };
+        if (typeof fbq === 'function') fbq('track', 'Lead');
+        if (sb) {
+          const { error } = await sb.from('leads').insert([{
+            business_name: biz,
+            contact_name: name,
+            phone: phone,
+            line_id: lineId,
+            budget: budget,
+            notes: 'กรอกจากฟอร์มหน้าแรก (index.html)',
+            source: 'index.html',
+            status: 'NEW'
+          }]);
+          if (error) console.error('Supabase leads insert error:', error);
+        }
+        fetch('/api/line-notify', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        }).catch(e => console.error('LINE notify error:', e));
+      });
+    }
+  })();
+</script>
 </body></html>
